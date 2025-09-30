@@ -1,2 +1,280 @@
+type Token = {
+    address: string;
+    chainId: number;
+    image: string | `https://${string}`;
+    name: string;
+    symbol: string;
+};
 
-export {  }
+type Tokens = Record<string, Token>;
+
+declare const attpConfig: {
+    attpAbi: ({
+        type: string;
+        inputs: {
+            name: string;
+            type: string;
+            baseType: string;
+            components: null;
+            arrayLength: null;
+            arrayChildren: null;
+        }[];
+        payable: boolean;
+        gas: null;
+        name?: undefined;
+        anonymous?: undefined;
+        constant?: undefined;
+        outputs?: undefined;
+        stateMutability?: undefined;
+    } | {
+        type: string;
+        inputs: {
+            name: string;
+            type: string;
+            baseType: string;
+            components: null;
+            arrayLength: null;
+            arrayChildren: null;
+        }[];
+        name: string;
+        payable?: undefined;
+        gas?: undefined;
+        anonymous?: undefined;
+        constant?: undefined;
+        outputs?: undefined;
+        stateMutability?: undefined;
+    } | {
+        type: string;
+        inputs: {
+            name: string;
+            type: string;
+            baseType: string;
+            indexed: boolean;
+            components: null;
+            arrayLength: null;
+            arrayChildren: null;
+        }[];
+        name: string;
+        anonymous: boolean;
+        payable?: undefined;
+        gas?: undefined;
+        constant?: undefined;
+        outputs?: undefined;
+        stateMutability?: undefined;
+    } | {
+        type: string;
+        inputs: {
+            name: string;
+            type: string;
+            baseType: string;
+            components: null;
+            arrayLength: null;
+            arrayChildren: null;
+        }[];
+        name: string;
+        constant: boolean;
+        outputs: {
+            name: string;
+            type: string;
+            baseType: string;
+            components: ({
+                name: string;
+                type: string;
+                baseType: string;
+                components: {
+                    name: string;
+                    type: string;
+                    baseType: string;
+                    components: null;
+                    arrayLength: null;
+                    arrayChildren: null;
+                }[];
+                arrayLength: null;
+                arrayChildren: null;
+            } | {
+                name: string;
+                type: string;
+                baseType: string;
+                components: null;
+                arrayLength: null;
+                arrayChildren: null;
+            })[];
+            arrayLength: null;
+            arrayChildren: null;
+        }[];
+        stateMutability: string;
+        payable: boolean;
+        gas: null;
+        anonymous?: undefined;
+    } | {
+        type: string;
+        inputs: never[];
+        name: string;
+        constant: boolean;
+        outputs: {
+            name: string;
+            type: string;
+            baseType: string;
+            components: null;
+            arrayLength: number;
+            arrayChildren: {
+                name: string;
+                type: string;
+                baseType: string;
+                components: null;
+                arrayLength: null;
+                arrayChildren: null;
+            };
+        }[];
+        stateMutability: string;
+        payable: boolean;
+        gas: null;
+        anonymous?: undefined;
+    } | {
+        type: string;
+        inputs: {
+            name: string;
+            type: string;
+            baseType: string;
+            components: null;
+            arrayLength: null;
+            arrayChildren: null;
+        }[];
+        name: string;
+        constant: boolean;
+        outputs: {
+            name: string;
+            type: string;
+            baseType: string;
+            components: null;
+            arrayLength: null;
+            arrayChildren: null;
+        }[];
+        stateMutability: string;
+        payable: boolean;
+        gas: null;
+        anonymous?: undefined;
+    } | {
+        type: string;
+        inputs: ({
+            name: string;
+            type: string;
+            baseType: string;
+            components: null;
+            arrayLength: number;
+            arrayChildren: {
+                name: string;
+                type: string;
+                baseType: string;
+                components: null;
+                arrayLength: null;
+                arrayChildren: null;
+            };
+        } | {
+            name: string;
+            type: string;
+            baseType: string;
+            components: null;
+            arrayLength: number;
+            arrayChildren: {
+                name: string;
+                type: string;
+                baseType: string;
+                components: null;
+                arrayLength: number;
+                arrayChildren: {
+                    name: string;
+                    type: string;
+                    baseType: string;
+                    components: null;
+                    arrayLength: null;
+                    arrayChildren: null;
+                };
+            };
+        })[];
+        name: string;
+        constant: boolean;
+        outputs: {
+            name: string;
+            type: string;
+            baseType: string;
+            components: null;
+            arrayLength: null;
+            arrayChildren: null;
+        }[];
+        stateMutability: string;
+        payable: boolean;
+        gas: null;
+        anonymous?: undefined;
+    } | {
+        type: string;
+        inputs: ({
+            name: string;
+            type: string;
+            baseType: string;
+            components: null;
+            arrayLength: null;
+            arrayChildren: null;
+        } | {
+            name: string;
+            type: string;
+            baseType: string;
+            components: null;
+            arrayLength: number;
+            arrayChildren: {
+                name: string;
+                type: string;
+                baseType: string;
+                components: null;
+                arrayLength: null;
+                arrayChildren: null;
+            };
+        } | {
+            name: string;
+            type: string;
+            baseType: string;
+            components: null;
+            arrayLength: number;
+            arrayChildren: {
+                name: string;
+                type: string;
+                baseType: string;
+                components: null;
+                arrayLength: number;
+                arrayChildren: {
+                    name: string;
+                    type: string;
+                    baseType: string;
+                    components: null;
+                    arrayLength: null;
+                    arrayChildren: null;
+                };
+            };
+        })[];
+        name: string;
+        constant: boolean;
+        outputs: never[];
+        stateMutability: string;
+        payable: boolean;
+        gas: null;
+        anonymous?: undefined;
+    } | {
+        type: string;
+        inputs: never[];
+        payable: boolean;
+        gas?: undefined;
+        name?: undefined;
+        anonymous?: undefined;
+        constant?: undefined;
+        outputs?: undefined;
+        stateMutability?: undefined;
+    })[];
+    mainnetConfig: {};
+    testnetConfig: {
+        [x: number]: Tokens;
+    };
+    USDC_IMG: string;
+    USDT_IMG: string;
+};
+
+export { attpConfig as default };
