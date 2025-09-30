@@ -1,3 +1,5 @@
+import { Chain } from 'viem';
+
 type Token = {
     address: string;
     chainId: number;
@@ -7,6 +9,12 @@ type Token = {
 };
 
 type Tokens = Record<string, Token>;
+type ChainConfig = Record<number, Record<string, string | Tokens>>;
+
+type NetworkConfig = {
+    chains: Chain[];
+    chainsConfig: ChainConfig;
+};
 
 declare const attpConfig: {
     attpAbi: ({
@@ -270,11 +278,11 @@ declare const attpConfig: {
         stateMutability?: undefined;
     })[];
     mainnetConfig: {};
-    testnetConfig: {
-        [x: number]: Record<string, string | Tokens>;
-    };
+    testnetConfig: NetworkConfig;
     USDC_IMG: string;
     USDT_IMG: string;
+    DAI_IMG: string;
+    OP_IMG: string;
 };
 
 export { attpConfig as default };

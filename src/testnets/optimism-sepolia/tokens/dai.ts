@@ -1,7 +1,7 @@
 import { optimismSepolia } from "viem/chains";
 import { Token } from "../../../../types/token";
 import deployments from "../../../json/deployments.json"
-import { DAI_IMG } from "../../../utils/dai-img";
+import { DAI_IMG } from "../../../utils/asset-imgs";
 
 const DAI: Token = {
     name: "Dai Coin",

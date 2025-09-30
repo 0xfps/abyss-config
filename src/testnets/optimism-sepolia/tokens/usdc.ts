@@ -1,7 +1,7 @@
 import { optimismSepolia } from "viem/chains";
 import { Token } from "../../../../types/token";
 import deployments from "../../../json/deployments.json"
-import { USDC_IMG } from "../../../utils/usdc-image";
+import { USDC_IMG } from "../../../utils/asset-imgs";
 
 const USDC: Token = {
     name: "USD Coin",

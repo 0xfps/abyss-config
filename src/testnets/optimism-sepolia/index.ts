@@ -4,11 +4,13 @@ import deployments from "../../json/deployments.json"
 import dai from "./tokens/dai";
 import usdc from "./tokens/usdc";
 import usdt from "./tokens/usdt";
+import eth from "./tokens/eth";
 
 const tokens: Tokens = {
     ...usdc,
     ...usdt,
-    ...dai
+    ...dai,
+    ...eth
 }
 
 export const optimismSepoliaChainConfig: ChainConfig = {

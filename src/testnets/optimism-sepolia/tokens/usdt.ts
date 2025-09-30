@@ -1,7 +1,7 @@
 import { optimismSepolia } from "viem/chains";
 import { Token } from "../../../../types/token";
 import deployments from "../../../json/deployments.json"
-import { USDT_IMG } from "../../../utils/usdt-image";
+import { USDT_IMG } from "../../../utils/asset-imgs";
 
 const USDT: Token = {
     name: "Tether USD",
