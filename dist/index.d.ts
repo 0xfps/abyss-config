@@ -271,7 +271,7 @@ declare const attpConfig: {
     })[];
     mainnetConfig: {};
     testnetConfig: {
-        [x: number]: Tokens;
+        [x: number]: Record<string, string | Tokens>;
     };
     USDC_IMG: string;
     USDT_IMG: string;

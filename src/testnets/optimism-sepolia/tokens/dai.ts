@@ -6,7 +6,7 @@ import { DAI_IMG } from "../../../utils/dai-img";
 const DAI: Token = {
     name: "Dai Coin",
     chainId: optimismSepolia.id,
-    address: deployments[optimismSepolia.id].addressAndTokens.usdc,
+    address: deployments[optimismSepolia.id].addresses.usdc,
     symbol: "DAI",
     image: DAI_IMG
 }

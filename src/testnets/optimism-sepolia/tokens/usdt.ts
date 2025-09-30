@@ -6,7 +6,7 @@ import { USDT_IMG } from "../../../utils/usdt-image";
 const USDT: Token = {
     name: "Tether USD",
     chainId: optimismSepolia.id,
-    address: deployments[optimismSepolia.id].addressAndTokens.usdt,
+    address: deployments[optimismSepolia.id].addresses.usdt,
     symbol: "USDT",
     image: USDT_IMG
 }

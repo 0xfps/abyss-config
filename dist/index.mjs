@@ -22,11 +22,68 @@ var mainnet_default = mainnetConfig;
 // src/testnets/optimism-sepolia/index.ts
 import { optimismSepolia as optimismSepolia4 } from "wagmi/chains";
 
+// src/json/deployments.json
+var deployments_default = {
+  "97": {
+    addresses: {
+      address: "0x4848B39E385b45A4B8F96F980AC568C9bA4ee9f1",
+      usdc: "0xD0eA0Bcbf4FaDA718CdCf4076A90F5979f59c39c",
+      usdt: "0xBd747Eb2F19B3c8c2e580E7599cBAECEe4cD9c4A",
+      dai: "0x42b1Ec7BCdaeD5234CA4Dde9B694De717a26cEb2"
+    }
+  },
+  "43113": {
+    addresses: {
+      address: "0xdbf75825DcDFB08f758b232e3F549C8367e340D0",
+      usdc: "0x59cc8d9E1280F86aaA730cCfB3c91Ea9814Fb2F3",
+      usdt: "0xc39cb6Ead29bAb4c648F3BDC3bA7B6688250c315",
+      dai: "0xCD774B49274FEf89D5FEBC347Ad0D1960dA17F6c"
+    }
+  },
+  "80002": {
+    addresses: {
+      address: "0x4848B39E385b45A4B8F96F980AC568C9bA4ee9f1",
+      usdc: "0xD0eA0Bcbf4FaDA718CdCf4076A90F5979f59c39c",
+      usdt: "0xBd747Eb2F19B3c8c2e580E7599cBAECEe4cD9c4A",
+      dai: "0x42b1Ec7BCdaeD5234CA4Dde9B694De717a26cEb2"
+    }
+  },
+  "84532": {
+    addresses: {
+      address: "0xdbf75825DcDFB08f758b232e3F549C8367e340D0",
+      usdc: "0x59cc8d9E1280F86aaA730cCfB3c91Ea9814Fb2F3",
+      usdt: "0xc39cb6Ead29bAb4c648F3BDC3bA7B6688250c315",
+      dai: "0xCD774B49274FEf89D5FEBC347Ad0D1960dA17F6c"
+    }
+  },
+  "421614": {
+    addresses: {
+      address: "0xA895580745C5F4467EeF426B46DAD24956d49a95",
+      usdc: "0x4848B39E385b45A4B8F96F980AC568C9bA4ee9f1",
+      usdt: "0xD0eA0Bcbf4FaDA718CdCf4076A90F5979f59c39c",
+      dai: "0xBd747Eb2F19B3c8c2e580E7599cBAECEe4cD9c4A"
+    }
+  },
+  "11155111": {
+    addresses: {
+      address: "0x009c85f0dd55FdADD4aDF97F0f2cAfEC7edA93b7",
+      usdc: "0x47F8BBa4AAAf445Cb76AD82588C4Baf744d32970",
+      usdt: "0xDd42Ac2A91C0579F1EDFbA7E7ec95ffce4dBF379",
+      dai: "0x512A3448Ac8750eC9Eb17Ad6Dc692C306B915B76"
+    }
+  },
+  "11155420": {
+    addresses: {
+      address: "0x59cc8d9E1280F86aaA730cCfB3c91Ea9814Fb2F3",
+      usdc: "0xc39cb6Ead29bAb4c648F3BDC3bA7B6688250c315",
+      usdt: "0xCD774B49274FEf89D5FEBC347Ad0D1960dA17F6c",
+      dai: "0x1Cc91f87bfc29AB0c21AD1Cdfd6BDEa9461f48a1"
+    }
+  }
+};
+
 // src/testnets/optimism-sepolia/tokens/dai.ts
 import { optimismSepolia } from "viem/chains";
-
-// src/json/deployments.json
-var deployments_default = { "97": { addressAndTokens: { address: "0x4848B39E385b45A4B8F96F980AC568C9bA4ee9f1", usdc: "0xD0eA0Bcbf4FaDA718CdCf4076A90F5979f59c39c", usdt: "0xBd747Eb2F19B3c8c2e580E7599cBAECEe4cD9c4A", dai: "0x42b1Ec7BCdaeD5234CA4Dde9B694De717a26cEb2" } }, "43113": { addressAndTokens: { address: "0xdbf75825DcDFB08f758b232e3F549C8367e340D0", usdc: "0x59cc8d9E1280F86aaA730cCfB3c91Ea9814Fb2F3", usdt: "0xc39cb6Ead29bAb4c648F3BDC3bA7B6688250c315", dai: "0xCD774B49274FEf89D5FEBC347Ad0D1960dA17F6c" } }, "80002": { addressAndTokens: { address: "0x4848B39E385b45A4B8F96F980AC568C9bA4ee9f1", usdc: "0xD0eA0Bcbf4FaDA718CdCf4076A90F5979f59c39c", usdt: "0xBd747Eb2F19B3c8c2e580E7599cBAECEe4cD9c4A", dai: "0x42b1Ec7BCdaeD5234CA4Dde9B694De717a26cEb2" } }, "84532": { addressAndTokens: { address: "0xdbf75825DcDFB08f758b232e3F549C8367e340D0", usdc: "0x59cc8d9E1280F86aaA730cCfB3c91Ea9814Fb2F3", usdt: "0xc39cb6Ead29bAb4c648F3BDC3bA7B6688250c315", dai: "0xCD774B49274FEf89D5FEBC347Ad0D1960dA17F6c" } }, "421614": { addressAndTokens: { address: "0xA895580745C5F4467EeF426B46DAD24956d49a95", usdc: "0x4848B39E385b45A4B8F96F980AC568C9bA4ee9f1", usdt: "0xD0eA0Bcbf4FaDA718CdCf4076A90F5979f59c39c", dai: "0xBd747Eb2F19B3c8c2e580E7599cBAECEe4cD9c4A" } }, "11155111": { addressAndTokens: { address: "0x009c85f0dd55FdADD4aDF97F0f2cAfEC7edA93b7", usdc: "0x47F8BBa4AAAf445Cb76AD82588C4Baf744d32970", usdt: "0xDd42Ac2A91C0579F1EDFbA7E7ec95ffce4dBF379", dai: "0x512A3448Ac8750eC9Eb17Ad6Dc692C306B915B76" } }, "11155420": { addressAndTokens: { address: "0x59cc8d9E1280F86aaA730cCfB3c91Ea9814Fb2F3", usdc: "0xc39cb6Ead29bAb4c648F3BDC3bA7B6688250c315", usdt: "0xCD774B49274FEf89D5FEBC347Ad0D1960dA17F6c", dai: "0x1Cc91f87bfc29AB0c21AD1Cdfd6BDEa9461f48a1" } } };
 
 // src/utils/dai-img.ts
 var DAI_IMG = `
@@ -43,7 +100,7 @@ var DAI_IMG = `
 var DAI = {
   name: "Dai Coin",
   chainId: optimismSepolia.id,
-  address: deployments_default[optimismSepolia.id].addressAndTokens.usdc,
+  address: deployments_default[optimismSepolia.id].addresses.usdc,
   symbol: "DAI",
   image: DAI_IMG
 };
@@ -68,7 +125,7 @@ var USDC_IMG = `
 var USDC = {
   name: "USD Coin",
   chainId: optimismSepolia2.id,
-  address: deployments_default[optimismSepolia2.id].addressAndTokens.usdc,
+  address: deployments_default[optimismSepolia2.id].addresses.usdc,
   symbol: "USDC",
   image: USDC_IMG
 };
@@ -92,7 +149,7 @@ var USDT_IMG = `
 var USDT = {
   name: "Tether USD",
   chainId: optimismSepolia3.id,
-  address: deployments_default[optimismSepolia3.id].addressAndTokens.usdt,
+  address: deployments_default[optimismSepolia3.id].addresses.usdt,
   symbol: "USDT",
   image: USDT_IMG
 };
@@ -101,7 +158,10 @@ var usdt_default = { [USDT.address]: USDT };
 // src/testnets/optimism-sepolia/index.ts
 var tokens = __spreadValues(__spreadValues(__spreadValues({}, usdc_default), usdt_default), dai_default);
 var optimismSepoliaChainConfig = {
-  [optimismSepolia4.id]: tokens
+  [optimismSepolia4.id]: {
+    attpAddress: deployments_default[optimismSepolia4.id].addresses.address,
+    tokens: __spreadValues({}, tokens)
+  }
 };
 
 // src/config/testnet.ts

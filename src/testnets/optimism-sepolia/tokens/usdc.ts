@@ -6,7 +6,7 @@ import { USDC_IMG } from "../../../utils/usdc-image";
 const USDC: Token = {
     name: "USD Coin",
     chainId: optimismSepolia.id,
-    address: deployments[optimismSepolia.id].addressAndTokens.usdc,
+    address: deployments[optimismSepolia.id].addresses.usdc,
     symbol: "USDC",
     image: USDC_IMG
 }
