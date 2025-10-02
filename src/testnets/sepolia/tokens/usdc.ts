@@ -1,0 +1,14 @@
+import { sepolia } from "viem/chains";
+import { Token } from "../../../../types/token";
+import deployments from "../../../json/deployments.json"
+import { USDC_IMG } from "../../../utils/asset-imgs";
+
+const USDC: Token = {
+    name: "USD Coin",
+    chainId: sepolia.id,
+    address: deployments[sepolia.id].addresses.usdc,
+    symbol: "USDC",
+    image: USDC_IMG
+}
+
+export default { [USDC.address]: USDC }

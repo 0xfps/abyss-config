@@ -1,6 +1,6 @@
 {
   "name": "@fifteenfigures/attp-config",
-  "version": "0.0.5",
+  "version": "0.0.6",
   "description": "A collection of all ATTP contract ABIs, collated tokens and deployment addresses.",
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",

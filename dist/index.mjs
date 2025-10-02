@@ -20,13 +20,27 @@ var mainnetConfig = {};
 var mainnet_default = mainnetConfig;
 
 // src/testnets/_chains/index.ts
-import { optimismSepolia } from "viem/chains";
+import {
+  arbitrumSepolia,
+  avalancheFuji,
+  baseSepolia,
+  bscTestnet,
+  optimismSepolia,
+  polygonAmoy,
+  sepolia
+} from "viem/chains";
 var chains = [
-  optimismSepolia
+  arbitrumSepolia,
+  avalancheFuji,
+  baseSepolia,
+  bscTestnet,
+  optimismSepolia,
+  polygonAmoy,
+  sepolia
 ];
 
-// src/testnets/optimism-sepolia/index.ts
-import { optimismSepolia as optimismSepolia6 } from "wagmi/chains";
+// src/testnets/arbitrum-sepolia/index.ts
+import { arbitrumSepolia as arbitrumSepolia6 } from "wagmi/chains";
 
 // src/json/deployments.json
 var deployments_default = {
@@ -88,81 +102,420 @@ var deployments_default = {
   }
 };
 
-// src/testnets/optimism-sepolia/tokens/dai.ts
-import { optimismSepolia as optimismSepolia2 } from "viem/chains";
+// src/testnets/arbitrum-sepolia/tokens/dai.ts
+import { arbitrumSepolia as arbitrumSepolia2 } from "viem/chains";
 
 // src/utils/asset-imgs.ts
 import path from "path";
-function resolve(filePath) {
-  return path.join(__dirname, filePath);
+function resolveAssetFile(fileName) {
+  return path.join(__dirname, `../assets/${fileName}.svg`);
 }
-var DAI_IMG = resolve("../assets/dai.svg");
-var ETH_IMG = resolve("../assets/eth.svg");
-var OP_IMG = resolve("../assets/op.svg");
-var USDC_IMG = resolve("../assets/usdc.svg");
-var USDT_IMG = resolve("../assets/usdt.svg");
+var DAI_IMG = resolveAssetFile("dai");
+var ETH_IMG = resolveAssetFile("eth");
+var OP_IMG = resolveAssetFile("op");
+var USDC_IMG = resolveAssetFile("usdc");
+var USDT_IMG = resolveAssetFile("usdt");
+var AVAX_IMG = resolveAssetFile("avax");
+var BNB_IMG = resolveAssetFile("bnb");
+var MATIC_IMG = resolveAssetFile("matic");
 
-// src/testnets/optimism-sepolia/tokens/dai.ts
+// src/testnets/arbitrum-sepolia/tokens/dai.ts
 var DAI = {
   name: "Dai Coin",
-  chainId: optimismSepolia2.id,
-  address: deployments_default[optimismSepolia2.id].addresses.usdc,
+  chainId: arbitrumSepolia2.id,
+  address: deployments_default[arbitrumSepolia2.id].addresses.usdc,
   symbol: "DAI",
   image: DAI_IMG
 };
 var dai_default = { [DAI.address]: DAI };
 
-// src/testnets/optimism-sepolia/tokens/usdc.ts
-import { optimismSepolia as optimismSepolia3 } from "viem/chains";
+// src/testnets/arbitrum-sepolia/tokens/usdc.ts
+import { arbitrumSepolia as arbitrumSepolia3 } from "viem/chains";
 var USDC = {
   name: "USD Coin",
-  chainId: optimismSepolia3.id,
-  address: deployments_default[optimismSepolia3.id].addresses.usdc,
+  chainId: arbitrumSepolia3.id,
+  address: deployments_default[arbitrumSepolia3.id].addresses.usdc,
   symbol: "USDC",
   image: USDC_IMG
 };
 var usdc_default = { [USDC.address]: USDC };
 
-// src/testnets/optimism-sepolia/tokens/usdt.ts
-import { optimismSepolia as optimismSepolia4 } from "viem/chains";
+// src/testnets/arbitrum-sepolia/tokens/usdt.ts
+import { arbitrumSepolia as arbitrumSepolia4 } from "viem/chains";
 var USDT = {
   name: "Tether USD",
-  chainId: optimismSepolia4.id,
-  address: deployments_default[optimismSepolia4.id].addresses.usdt,
+  chainId: arbitrumSepolia4.id,
+  address: deployments_default[arbitrumSepolia4.id].addresses.usdt,
   symbol: "USDT",
   image: USDT_IMG
 };
 var usdt_default = { [USDT.address]: USDT };
 
-// src/testnets/optimism-sepolia/tokens/eth.ts
-import { optimismSepolia as optimismSepolia5 } from "viem/chains";
+// src/testnets/arbitrum-sepolia/tokens/eth.ts
+import { arbitrumSepolia as arbitrumSepolia5 } from "viem/chains";
 
 // ../../node_modules/ethers/lib.esm/constants/addresses.js
 var ZeroAddress = "0x0000000000000000000000000000000000000000";
 
-// src/testnets/optimism-sepolia/tokens/eth.ts
+// src/testnets/arbitrum-sepolia/tokens/eth.ts
 var ETH = {
   name: "Ether",
-  chainId: optimismSepolia5.id,
+  chainId: arbitrumSepolia5.id,
   address: ZeroAddress,
   symbol: "ETH",
   image: ETH_IMG
 };
 var eth_default = { [ETH.address]: ETH };
 
+// src/testnets/arbitrum-sepolia/index.ts
+var tokens = __spreadValues(__spreadValues(__spreadValues(__spreadValues({}, eth_default), usdc_default), usdt_default), dai_default);
+var arbitrumSepoliaChainConfig = {
+  [arbitrumSepolia6.id]: {
+    attpAddress: deployments_default[arbitrumSepolia6.id].addresses.address,
+    tokens: __spreadValues({}, tokens)
+  }
+};
+
+// src/testnets/avalanche-fuji/index.ts
+import { avalancheFuji as avalancheFuji6 } from "wagmi/chains";
+
+// src/testnets/avalanche-fuji/tokens/dai.ts
+import { avalancheFuji as avalancheFuji2 } from "viem/chains";
+var DAI2 = {
+  name: "Dai Coin",
+  chainId: avalancheFuji2.id,
+  address: deployments_default[avalancheFuji2.id].addresses.usdc,
+  symbol: "DAI",
+  image: DAI_IMG
+};
+var dai_default2 = { [DAI2.address]: DAI2 };
+
+// src/testnets/avalanche-fuji/tokens/usdc.ts
+import { avalancheFuji as avalancheFuji3 } from "viem/chains";
+var USDC2 = {
+  name: "USD Coin",
+  chainId: avalancheFuji3.id,
+  address: deployments_default[avalancheFuji3.id].addresses.usdc,
+  symbol: "USDC",
+  image: USDC_IMG
+};
+var usdc_default2 = { [USDC2.address]: USDC2 };
+
+// src/testnets/avalanche-fuji/tokens/usdt.ts
+import { avalancheFuji as avalancheFuji4 } from "viem/chains";
+var USDT2 = {
+  name: "Tether USD",
+  chainId: avalancheFuji4.id,
+  address: deployments_default[avalancheFuji4.id].addresses.usdt,
+  symbol: "USDT",
+  image: USDT_IMG
+};
+var usdt_default2 = { [USDT2.address]: USDT2 };
+
+// src/testnets/avalanche-fuji/tokens/avax.ts
+import { avalancheFuji as avalancheFuji5 } from "viem/chains";
+var AVAX = {
+  name: "Avax",
+  chainId: avalancheFuji5.id,
+  address: ZeroAddress,
+  symbol: "AVAX",
+  image: AVAX_IMG
+};
+var avax_default = { [AVAX.address]: AVAX };
+
+// src/testnets/avalanche-fuji/index.ts
+var tokens2 = __spreadValues(__spreadValues(__spreadValues(__spreadValues({}, avax_default), usdc_default2), usdt_default2), dai_default2);
+var avalancheFujiChainConfig = {
+  [avalancheFuji6.id]: {
+    attpAddress: deployments_default[avalancheFuji6.id].addresses.address,
+    tokens: __spreadValues({}, tokens2)
+  }
+};
+
+// src/testnets/base-sepolia/index.ts
+import { baseSepolia as baseSepolia6 } from "wagmi/chains";
+
+// src/testnets/base-sepolia/tokens/dai.ts
+import { baseSepolia as baseSepolia2 } from "viem/chains";
+var DAI3 = {
+  name: "Dai Coin",
+  chainId: baseSepolia2.id,
+  address: deployments_default[baseSepolia2.id].addresses.usdc,
+  symbol: "DAI",
+  image: DAI_IMG
+};
+var dai_default3 = { [DAI3.address]: DAI3 };
+
+// src/testnets/base-sepolia/tokens/usdc.ts
+import { baseSepolia as baseSepolia3 } from "viem/chains";
+var USDC3 = {
+  name: "USD Coin",
+  chainId: baseSepolia3.id,
+  address: deployments_default[baseSepolia3.id].addresses.usdc,
+  symbol: "USDC",
+  image: USDC_IMG
+};
+var usdc_default3 = { [USDC3.address]: USDC3 };
+
+// src/testnets/base-sepolia/tokens/usdt.ts
+import { baseSepolia as baseSepolia4 } from "viem/chains";
+var USDT3 = {
+  name: "Tether USD",
+  chainId: baseSepolia4.id,
+  address: deployments_default[baseSepolia4.id].addresses.usdt,
+  symbol: "USDT",
+  image: USDT_IMG
+};
+var usdt_default3 = { [USDT3.address]: USDT3 };
+
+// src/testnets/base-sepolia/tokens/eth.ts
+import { baseSepolia as baseSepolia5 } from "viem/chains";
+var ETH2 = {
+  name: "Ether",
+  chainId: baseSepolia5.id,
+  address: ZeroAddress,
+  symbol: "ETH",
+  image: ETH_IMG
+};
+var eth_default2 = { [ETH2.address]: ETH2 };
+
+// src/testnets/base-sepolia/index.ts
+var tokens3 = __spreadValues(__spreadValues(__spreadValues(__spreadValues({}, eth_default2), usdc_default3), usdt_default3), dai_default3);
+var baseSepoliaChainConfig = {
+  [baseSepolia6.id]: {
+    attpAddress: deployments_default[baseSepolia6.id].addresses.address,
+    tokens: __spreadValues({}, tokens3)
+  }
+};
+
+// src/testnets/bsc-testnet/index.ts
+import { bscTestnet as bscTestnet6 } from "wagmi/chains";
+
+// src/testnets/bsc-testnet/tokens/dai.ts
+import { bscTestnet as bscTestnet2 } from "viem/chains";
+var DAI4 = {
+  name: "Dai Coin",
+  chainId: bscTestnet2.id,
+  address: deployments_default[bscTestnet2.id].addresses.usdc,
+  symbol: "DAI",
+  image: DAI_IMG
+};
+var dai_default4 = { [DAI4.address]: DAI4 };
+
+// src/testnets/bsc-testnet/tokens/usdc.ts
+import { bscTestnet as bscTestnet3 } from "viem/chains";
+var USDC4 = {
+  name: "USD Coin",
+  chainId: bscTestnet3.id,
+  address: deployments_default[bscTestnet3.id].addresses.usdc,
+  symbol: "USDC",
+  image: USDC_IMG
+};
+var usdc_default4 = { [USDC4.address]: USDC4 };
+
+// src/testnets/bsc-testnet/tokens/usdt.ts
+import { bscTestnet as bscTestnet4 } from "viem/chains";
+var USDT4 = {
+  name: "Tether USD",
+  chainId: bscTestnet4.id,
+  address: deployments_default[bscTestnet4.id].addresses.usdt,
+  symbol: "USDT",
+  image: USDT_IMG
+};
+var usdt_default4 = { [USDT4.address]: USDT4 };
+
+// src/testnets/bsc-testnet/tokens/bnb.ts
+import { bscTestnet as bscTestnet5 } from "viem/chains";
+var BNB = {
+  name: "Ether",
+  chainId: bscTestnet5.id,
+  address: ZeroAddress,
+  symbol: "ETH",
+  image: BNB_IMG
+};
+var bnb_default = { [BNB.address]: BNB };
+
+// src/testnets/bsc-testnet/index.ts
+var tokens4 = __spreadValues(__spreadValues(__spreadValues(__spreadValues({}, bnb_default), usdc_default4), usdt_default4), dai_default4);
+var bscTestnetChainConfig = {
+  [bscTestnet6.id]: {
+    attpAddress: deployments_default[bscTestnet6.id].addresses.address,
+    tokens: __spreadValues({}, tokens4)
+  }
+};
+
 // src/testnets/optimism-sepolia/index.ts
-var tokens = __spreadValues(__spreadValues(__spreadValues(__spreadValues({}, usdc_default), usdt_default), dai_default), eth_default);
+import { optimismSepolia as optimismSepolia6 } from "wagmi/chains";
+
+// src/testnets/optimism-sepolia/tokens/dai.ts
+import { optimismSepolia as optimismSepolia2 } from "viem/chains";
+var DAI5 = {
+  name: "Dai Coin",
+  chainId: optimismSepolia2.id,
+  address: deployments_default[optimismSepolia2.id].addresses.usdc,
+  symbol: "DAI",
+  image: DAI_IMG
+};
+var dai_default5 = { [DAI5.address]: DAI5 };
+
+// src/testnets/optimism-sepolia/tokens/usdc.ts
+import { optimismSepolia as optimismSepolia3 } from "viem/chains";
+var USDC5 = {
+  name: "USD Coin",
+  chainId: optimismSepolia3.id,
+  address: deployments_default[optimismSepolia3.id].addresses.usdc,
+  symbol: "USDC",
+  image: USDC_IMG
+};
+var usdc_default5 = { [USDC5.address]: USDC5 };
+
+// src/testnets/optimism-sepolia/tokens/usdt.ts
+import { optimismSepolia as optimismSepolia4 } from "viem/chains";
+var USDT5 = {
+  name: "Tether USD",
+  chainId: optimismSepolia4.id,
+  address: deployments_default[optimismSepolia4.id].addresses.usdt,
+  symbol: "USDT",
+  image: USDT_IMG
+};
+var usdt_default5 = { [USDT5.address]: USDT5 };
+
+// src/testnets/optimism-sepolia/tokens/eth.ts
+import { optimismSepolia as optimismSepolia5 } from "viem/chains";
+var ETH3 = {
+  name: "Ether",
+  chainId: optimismSepolia5.id,
+  address: ZeroAddress,
+  symbol: "ETH",
+  image: ETH_IMG
+};
+var eth_default3 = { [ETH3.address]: ETH3 };
+
+// src/testnets/optimism-sepolia/index.ts
+var tokens5 = __spreadValues(__spreadValues(__spreadValues(__spreadValues({}, eth_default3), usdc_default5), usdt_default5), dai_default5);
 var optimismSepoliaChainConfig = {
   [optimismSepolia6.id]: {
     attpAddress: deployments_default[optimismSepolia6.id].addresses.address,
-    tokens: __spreadValues({}, tokens)
+    tokens: __spreadValues({}, tokens5)
+  }
+};
+
+// src/testnets/polygon-amoy/index.ts
+import { polygonAmoy as polygonAmoy6 } from "wagmi/chains";
+
+// src/testnets/polygon-amoy/tokens/dai.ts
+import { polygonAmoy as polygonAmoy2 } from "viem/chains";
+var DAI6 = {
+  name: "Dai Coin",
+  chainId: polygonAmoy2.id,
+  address: deployments_default[polygonAmoy2.id].addresses.usdc,
+  symbol: "DAI",
+  image: DAI_IMG
+};
+var dai_default6 = { [DAI6.address]: DAI6 };
+
+// src/testnets/polygon-amoy/tokens/usdc.ts
+import { polygonAmoy as polygonAmoy3 } from "viem/chains";
+var USDC6 = {
+  name: "USD Coin",
+  chainId: polygonAmoy3.id,
+  address: deployments_default[polygonAmoy3.id].addresses.usdc,
+  symbol: "USDC",
+  image: USDC_IMG
+};
+var usdc_default6 = { [USDC6.address]: USDC6 };
+
+// src/testnets/polygon-amoy/tokens/usdt.ts
+import { polygonAmoy as polygonAmoy4 } from "viem/chains";
+var USDT6 = {
+  name: "Tether USD",
+  chainId: polygonAmoy4.id,
+  address: deployments_default[polygonAmoy4.id].addresses.usdt,
+  symbol: "USDT",
+  image: USDT_IMG
+};
+var usdt_default6 = { [USDT6.address]: USDT6 };
+
+// src/testnets/polygon-amoy/tokens/matic.ts
+import { polygonAmoy as polygonAmoy5 } from "viem/chains";
+var MATIC = {
+  name: "Ether",
+  chainId: polygonAmoy5.id,
+  address: ZeroAddress,
+  symbol: "ETH",
+  image: MATIC_IMG
+};
+var matic_default = { [MATIC.address]: MATIC };
+
+// src/testnets/polygon-amoy/index.ts
+var tokens6 = __spreadValues(__spreadValues(__spreadValues(__spreadValues({}, matic_default), usdc_default6), usdt_default6), dai_default6);
+var polygonAmoyChainConfig = {
+  [polygonAmoy6.id]: {
+    attpAddress: deployments_default[polygonAmoy6.id].addresses.address,
+    tokens: __spreadValues({}, tokens6)
+  }
+};
+
+// src/testnets/sepolia/index.ts
+import { sepolia as sepolia6 } from "wagmi/chains";
+
+// src/testnets/sepolia/tokens/dai.ts
+import { sepolia as sepolia2 } from "viem/chains";
+var DAI7 = {
+  name: "Dai Coin",
+  chainId: sepolia2.id,
+  address: deployments_default[sepolia2.id].addresses.usdc,
+  symbol: "DAI",
+  image: DAI_IMG
+};
+var dai_default7 = { [DAI7.address]: DAI7 };
+
+// src/testnets/sepolia/tokens/usdc.ts
+import { sepolia as sepolia3 } from "viem/chains";
+var USDC7 = {
+  name: "USD Coin",
+  chainId: sepolia3.id,
+  address: deployments_default[sepolia3.id].addresses.usdc,
+  symbol: "USDC",
+  image: USDC_IMG
+};
+var usdc_default7 = { [USDC7.address]: USDC7 };
+
+// src/testnets/sepolia/tokens/usdt.ts
+import { sepolia as sepolia4 } from "viem/chains";
+var USDT7 = {
+  name: "Tether USD",
+  chainId: sepolia4.id,
+  address: deployments_default[sepolia4.id].addresses.usdt,
+  symbol: "USDT",
+  image: USDT_IMG
+};
+var usdt_default7 = { [USDT7.address]: USDT7 };
+
+// src/testnets/sepolia/tokens/eth.ts
+import { sepolia as sepolia5 } from "viem/chains";
+var ETH4 = {
+  name: "Ether",
+  chainId: sepolia5.id,
+  address: ZeroAddress,
+  symbol: "ETH",
+  image: ETH_IMG
+};
+var eth_default4 = { [ETH4.address]: ETH4 };
+
+// src/testnets/sepolia/index.ts
+var tokens7 = __spreadValues(__spreadValues(__spreadValues(__spreadValues({}, eth_default4), usdc_default7), usdt_default7), dai_default7);
+var sepoliaChainConfig = {
+  [sepolia6.id]: {
+    attpAddress: deployments_default[sepolia6.id].addresses.address,
+    tokens: __spreadValues({}, tokens7)
   }
 };
 
 // src/config/testnet.ts
 var testnetConfig = {
   chains,
-  chainsConfig: __spreadValues({}, optimismSepoliaChainConfig)
+  chainsConfig: __spreadValues(__spreadValues(__spreadValues(__spreadValues(__spreadValues(__spreadValues(__spreadValues({}, avalancheFujiChainConfig), arbitrumSepoliaChainConfig), baseSepoliaChainConfig), bscTestnetChainConfig), optimismSepoliaChainConfig), polygonAmoyChainConfig), sepoliaChainConfig)
 };
 var testnet_default = testnetConfig;
 
@@ -736,10 +1089,14 @@ var attpConfig = {
   attpAbi: abi,
   mainnetConfig: mainnet_default,
   testnetConfig: testnet_default,
-  USDC_IMG,
-  USDT_IMG,
+  AVAX_IMG,
+  BNB_IMG,
   DAI_IMG,
-  OP_IMG
+  ETH_IMG,
+  MATIC_IMG,
+  OP_IMG,
+  USDC_IMG,
+  USDT_IMG
 };
 var index_default = attpConfig;
 export {

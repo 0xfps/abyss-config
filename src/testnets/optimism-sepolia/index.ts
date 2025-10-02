@@ -7,10 +7,10 @@ import usdt from "./tokens/usdt";
 import eth from "./tokens/eth";
 
 const tokens: Tokens = {
+    ...eth,
     ...usdc,
     ...usdt,
-    ...dai,
-    ...eth
+    ...dai
 }
 
 export const optimismSepoliaChainConfig: ChainConfig = {

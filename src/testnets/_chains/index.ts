@@ -1,6 +1,20 @@
 import { Chain } from "viem";
-import { optimismSepolia } from "viem/chains";
+import {
+    arbitrumSepolia,
+    avalancheFuji,
+    baseSepolia,
+    bscTestnet,
+    optimismSepolia,
+    polygonAmoy,
+    sepolia
+} from "viem/chains";
 
 export const chains: Chain[] = [
-    optimismSepolia
+    arbitrumSepolia,
+    avalancheFuji,
+    baseSepolia,
+    bscTestnet,
+    optimismSepolia,
+    polygonAmoy,
+    sepolia
 ]

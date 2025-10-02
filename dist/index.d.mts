@@ -279,10 +279,14 @@ declare const attpConfig: {
     })[];
     mainnetConfig: {};
     testnetConfig: NetworkConfig;
+    AVAX_IMG: string;
+    BNB_IMG: string;
+    DAI_IMG: string;
+    ETH_IMG: string;
+    MATIC_IMG: string;
+    OP_IMG: string;
     USDC_IMG: string;
     USDT_IMG: string;
-    DAI_IMG: string;
-    OP_IMG: string;
 };
 
 export { attpConfig as default };
