@@ -169,58 +169,6 @@ declare const attpConfig: {
             type: string;
             baseType: string;
             components: null;
-            arrayLength: number;
-            arrayChildren: {
-                name: string;
-                type: string;
-                baseType: string;
-                components: null;
-                arrayLength: null;
-                arrayChildren: null;
-            };
-        } | {
-            name: string;
-            type: string;
-            baseType: string;
-            components: null;
-            arrayLength: number;
-            arrayChildren: {
-                name: string;
-                type: string;
-                baseType: string;
-                components: null;
-                arrayLength: number;
-                arrayChildren: {
-                    name: string;
-                    type: string;
-                    baseType: string;
-                    components: null;
-                    arrayLength: null;
-                    arrayChildren: null;
-                };
-            };
-        })[];
-        name: string;
-        constant: boolean;
-        outputs: {
-            name: string;
-            type: string;
-            baseType: string;
-            components: null;
-            arrayLength: null;
-            arrayChildren: null;
-        }[];
-        stateMutability: string;
-        payable: boolean;
-        gas: null;
-        anonymous?: undefined;
-    } | {
-        type: string;
-        inputs: ({
-            name: string;
-            type: string;
-            baseType: string;
-            components: null;
             arrayLength: null;
             arrayChildren: null;
         } | {
