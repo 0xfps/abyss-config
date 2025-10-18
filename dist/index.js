@@ -48,6 +48,15 @@ __export(index_exports, {
 });
 module.exports = __toCommonJS(index_exports);
 
+// deployments/testnet/arbitrumsepolia/main.json
+var abi = [{ type: "constructor", inputs: [{ name: "initLeaf", type: "bytes32", baseType: "bytes32", components: null, arrayLength: null, arrayChildren: null }, { name: "_verifier", type: "address", baseType: "address", components: null, arrayLength: null, arrayChildren: null }, { name: "silentToken", type: "address", baseType: "address", components: null, arrayLength: null, arrayChildren: null }, { name: "name", type: "string", baseType: "string", components: null, arrayLength: null, arrayChildren: null }, { name: "symbol", type: "string", baseType: "string", components: null, arrayLength: null, arrayChildren: null }], payable: false, gas: null }, { type: "error", inputs: [{ name: "spender", type: "address", baseType: "address", components: null, arrayLength: null, arrayChildren: null }, { name: "allowance", type: "uint256", baseType: "uint256", components: null, arrayLength: null, arrayChildren: null }, { name: "needed", type: "uint256", baseType: "uint256", components: null, arrayLength: null, arrayChildren: null }], name: "ERC20InsufficientAllowance" }, { type: "error", inputs: [{ name: "sender", type: "address", baseType: "address", components: null, arrayLength: null, arrayChildren: null }, { name: "balance", type: "uint256", baseType: "uint256", components: null, arrayLength: null, arrayChildren: null }, { name: "needed", type: "uint256", baseType: "uint256", components: null, arrayLength: null, arrayChildren: null }], name: "ERC20InsufficientBalance" }, { type: "error", inputs: [{ name: "approver", type: "address", baseType: "address", components: null, arrayLength: null, arrayChildren: null }], name: "ERC20InvalidApprover" }, { type: "error", inputs: [{ name: "receiver", type: "address", baseType: "address", components: null, arrayLength: null, arrayChildren: null }], name: "ERC20InvalidReceiver" }, { type: "error", inputs: [{ name: "sender", type: "address", baseType: "address", components: null, arrayLength: null, arrayChildren: null }], name: "ERC20InvalidSender" }, { type: "error", inputs: [{ name: "spender", type: "address", baseType: "address", components: null, arrayLength: null, arrayChildren: null }], name: "ERC20InvalidSpender" }, { type: "error", inputs: [{ name: "ethSent", type: "uint256", baseType: "uint256", components: null, arrayLength: null, arrayChildren: null }, { name: "deposit", type: "uint256", baseType: "uint256", components: null, arrayLength: null, arrayChildren: null }], name: "ETHSentLessThanDeposit" }, { type: "error", inputs: [{ name: "leaf", type: "bytes32", baseType: "bytes32", components: null, arrayLength: null, arrayChildren: null }], name: "KeyAlreadyUsed" }, { type: "error", inputs: [{ name: "nullifier", type: "uint256", baseType: "uint256", components: null, arrayLength: null, arrayChildren: null }], name: "NullifierUsed" }, { type: "error", inputs: [], name: "ProofNotVerified" }, { type: "error", inputs: [], name: "ReentrancyGuardReentrantCall" }, { type: "error", inputs: [{ name: "root", type: "bytes32", baseType: "bytes32", components: null, arrayLength: null, arrayChildren: null }], name: "RootNotInHistory" }, { type: "error", inputs: [{ name: "withdrawal", type: "uint256", baseType: "uint256", components: null, arrayLength: null, arrayChildren: null }], name: "WithdrawalExceedsMax" }, { type: "event", inputs: [{ name: "owner", type: "address", baseType: "address", indexed: true, components: null, arrayLength: null, arrayChildren: null }, { name: "spender", type: "address", baseType: "address", indexed: true, components: null, arrayLength: null, arrayChildren: null }, { name: "value", type: "uint256", baseType: "uint256", indexed: false, components: null, arrayLength: null, arrayChildren: null }], name: "Approval", anonymous: false }, { type: "event", inputs: [{ name: "leaf", type: "bytes32", baseType: "bytes32", indexed: true, components: null, arrayLength: null, arrayChildren: null }], name: "DepositAdded", anonymous: false }, { type: "event", inputs: [{ name: "from", type: "address", baseType: "address", indexed: true, components: null, arrayLength: null, arrayChildren: null }, { name: "to", type: "address", baseType: "address", indexed: true, components: null, arrayLength: null, arrayChildren: null }, { name: "value", type: "uint256", baseType: "uint256", indexed: false, components: null, arrayLength: null, arrayChildren: null }], name: "Transfer", anonymous: false }, { type: "function", inputs: [{ name: "owner", type: "address", baseType: "address", components: null, arrayLength: null, arrayChildren: null }, { name: "spender", type: "address", baseType: "address", components: null, arrayLength: null, arrayChildren: null }], name: "allowance", constant: true, outputs: [{ name: "", type: "uint256", baseType: "uint256", components: null, arrayLength: null, arrayChildren: null }], stateMutability: "view", payable: false, gas: null }, { type: "function", inputs: [{ name: "spender", type: "address", baseType: "address", components: null, arrayLength: null, arrayChildren: null }, { name: "value", type: "uint256", baseType: "uint256", components: null, arrayLength: null, arrayChildren: null }], name: "approve", constant: false, outputs: [{ name: "", type: "bool", baseType: "bool", components: null, arrayLength: null, arrayChildren: null }], stateMutability: "nonpayable", payable: false, gas: null }, { type: "function", inputs: [{ name: "account", type: "address", baseType: "address", components: null, arrayLength: null, arrayChildren: null }], name: "balanceOf", constant: true, outputs: [{ name: "", type: "uint256", baseType: "uint256", components: null, arrayLength: null, arrayChildren: null }], stateMutability: "view", payable: false, gas: null }, { type: "function", inputs: [], name: "decimals", constant: true, outputs: [{ name: "", type: "uint8", baseType: "uint8", components: null, arrayLength: null, arrayChildren: null }], stateMutability: "pure", payable: false, gas: null }, { type: "function", inputs: [{ name: "depositParams", type: "tuple", baseType: "tuple", components: [{ name: "depositKey", type: "bytes", baseType: "bytes", components: null, arrayLength: null, arrayChildren: null }, { name: "includeLeaf", type: "bool", baseType: "bool", components: null, arrayLength: null, arrayChildren: null }, { name: "recipient", type: "address", baseType: "address", components: null, arrayLength: null, arrayChildren: null }], arrayLength: null, arrayChildren: null }], name: "deposit", constant: false, outputs: [], stateMutability: "nonpayable", payable: false, gas: null }, { type: "function", inputs: [], name: "getLast64Roots", constant: true, outputs: [{ name: "", type: "bytes32[64]", baseType: "array", components: null, arrayLength: 64, arrayChildren: { name: "", type: "bytes32", baseType: "bytes32", components: null, arrayLength: null, arrayChildren: null } }], stateMutability: "view", payable: false, gas: null }, { type: "function", inputs: [], name: "length", constant: true, outputs: [{ name: "", type: "uint40", baseType: "uint40", components: null, arrayLength: null, arrayChildren: null }], stateMutability: "view", payable: false, gas: null }, { type: "function", inputs: [], name: "name", constant: true, outputs: [{ name: "", type: "string", baseType: "string", components: null, arrayLength: null, arrayChildren: null }], stateMutability: "view", payable: false, gas: null }, { type: "function", inputs: [], name: "root", constant: true, outputs: [{ name: "", type: "bytes32", baseType: "bytes32", components: null, arrayLength: null, arrayChildren: null }], stateMutability: "view", payable: false, gas: null }, { type: "function", inputs: [], name: "symbol", constant: true, outputs: [{ name: "", type: "string", baseType: "string", components: null, arrayLength: null, arrayChildren: null }], stateMutability: "view", payable: false, gas: null }, { type: "function", inputs: [], name: "totalSupply", constant: true, outputs: [{ name: "", type: "uint256", baseType: "uint256", components: null, arrayLength: null, arrayChildren: null }], stateMutability: "view", payable: false, gas: null }, { type: "function", inputs: [{ name: "to", type: "address", baseType: "address", components: null, arrayLength: null, arrayChildren: null }, { name: "value", type: "uint256", baseType: "uint256", components: null, arrayLength: null, arrayChildren: null }], name: "transfer", constant: false, outputs: [{ name: "", type: "bool", baseType: "bool", components: null, arrayLength: null, arrayChildren: null }], stateMutability: "nonpayable", payable: false, gas: null }, { type: "function", inputs: [{ name: "from", type: "address", baseType: "address", components: null, arrayLength: null, arrayChildren: null }, { name: "to", type: "address", baseType: "address", components: null, arrayLength: null, arrayChildren: null }, { name: "value", type: "uint256", baseType: "uint256", components: null, arrayLength: null, arrayChildren: null }], name: "transferFrom", constant: false, outputs: [{ name: "", type: "bool", baseType: "bool", components: null, arrayLength: null, arrayChildren: null }], stateMutability: "nonpayable", payable: false, gas: null }, { type: "function", inputs: [{ name: "amount", type: "uint256", baseType: "uint256", components: null, arrayLength: null, arrayChildren: null }, { name: "recipient", type: "address", baseType: "address", components: null, arrayLength: null, arrayChildren: null }], name: "unWrap", constant: false, outputs: [], stateMutability: "nonpayable", payable: false, gas: null }, { type: "function", inputs: [{ name: "root", type: "bytes32", baseType: "bytes32", components: null, arrayLength: null, arrayChildren: null }, { name: "withdrawalKey", type: "bytes", baseType: "bytes", components: null, arrayLength: null, arrayChildren: null }, { name: "pA", type: "uint256[2]", baseType: "array", components: null, arrayLength: 2, arrayChildren: { name: "", type: "uint256", baseType: "uint256", components: null, arrayLength: null, arrayChildren: null } }, { name: "pB", type: "uint256[2][2]", baseType: "array", components: null, arrayLength: 2, arrayChildren: { name: "", type: "uint256[2]", baseType: "array", components: null, arrayLength: 2, arrayChildren: { name: "", type: "uint256", baseType: "uint256", components: null, arrayLength: null, arrayChildren: null } } }, { name: "pC", type: "uint256[2]", baseType: "array", components: null, arrayLength: 2, arrayChildren: { name: "", type: "uint256", baseType: "uint256", components: null, arrayLength: null, arrayChildren: null } }, { name: "nullifier", type: "uint256", baseType: "uint256", components: null, arrayLength: null, arrayChildren: null }, { name: "recipient", type: "address", baseType: "address", components: null, arrayLength: null, arrayChildren: null }, { name: "amount", type: "uint256", baseType: "uint256", components: null, arrayLength: null, arrayChildren: null }], name: "withdraw", constant: false, outputs: [], stateMutability: "nonpayable", payable: false, gas: null }, { type: "function", inputs: [{ name: "withdrawalKeyHash", type: "bytes", baseType: "bytes", components: null, arrayLength: null, arrayChildren: null }], name: "withdrawals", constant: true, outputs: [{ name: "amountWithdrawn", type: "uint256", baseType: "uint256", components: null, arrayLength: null, arrayChildren: null }], stateMutability: "view", payable: false, gas: null }, { type: "fallback", inputs: [], payable: true }];
+
+// deployments/testnet/arbitrumsepolia/oracle-registry.json
+var abi2 = [{ type: "constructor", inputs: [{ name: "multiSigAddress", type: "address", baseType: "address", components: null, arrayLength: null, arrayChildren: null }, { name: "oracleParams", type: "tuple[]", baseType: "array", components: null, arrayLength: -1, arrayChildren: { name: "", type: "tuple", baseType: "tuple", components: [{ name: "asset", type: "address", baseType: "address", components: null, arrayLength: null, arrayChildren: null }, { name: "priceFeedId", type: "bytes32", baseType: "bytes32", components: null, arrayLength: null, arrayChildren: null }], arrayLength: null, arrayChildren: null } }], payable: false, gas: null }, { type: "error", inputs: [], name: "NotOwner" }, { type: "function", inputs: [{ name: "oracleParams", type: "tuple[]", baseType: "array", components: null, arrayLength: -1, arrayChildren: { name: "", type: "tuple", baseType: "tuple", components: [{ name: "asset", type: "address", baseType: "address", components: null, arrayLength: null, arrayChildren: null }, { name: "priceFeedId", type: "bytes32", baseType: "bytes32", components: null, arrayLength: null, arrayChildren: null }], arrayLength: null, arrayChildren: null } }], name: "addAssetPriceFeeds", constant: false, outputs: [], stateMutability: "nonpayable", payable: false, gas: null }, { type: "function", inputs: [{ name: "asset", type: "address", baseType: "address", components: null, arrayLength: null, arrayChildren: null }], name: "getPriceFeed", constant: true, outputs: [{ name: "", type: "bytes32", baseType: "bytes32", components: null, arrayLength: null, arrayChildren: null }], stateMutability: "view", payable: false, gas: null }, { type: "function", inputs: [], name: "owner", constant: true, outputs: [{ name: "", type: "address", baseType: "address", components: null, arrayLength: null, arrayChildren: null }], stateMutability: "view", payable: false, gas: null }, { type: "function", inputs: [{ name: "assets", type: "address[]", baseType: "array", components: null, arrayLength: -1, arrayChildren: { name: "", type: "address", baseType: "address", components: null, arrayLength: null, arrayChildren: null } }], name: "removeAssetPriceFeeds", constant: false, outputs: [], stateMutability: "nonpayable", payable: false, gas: null }];
+
+// deployments/testnet/arbitrumsepolia/swapper.json
+var abi3 = [{ type: "constructor", inputs: [{ name: "name", type: "string", baseType: "string", components: null, arrayLength: null, arrayChildren: null }, { name: "symbol", type: "string", baseType: "string", components: null, arrayLength: null, arrayChildren: null }, { name: "registry", type: "address", baseType: "address", components: null, arrayLength: null, arrayChildren: null }, { name: "pyth", type: "address", baseType: "address", components: null, arrayLength: null, arrayChildren: null }, { name: "stables", type: "address[]", baseType: "array", components: null, arrayLength: -1, arrayChildren: { name: "", type: "address", baseType: "address", components: null, arrayLength: null, arrayChildren: null } }], payable: false, gas: null }, { type: "error", inputs: [{ name: "spender", type: "address", baseType: "address", components: null, arrayLength: null, arrayChildren: null }, { name: "allowance", type: "uint256", baseType: "uint256", components: null, arrayLength: null, arrayChildren: null }, { name: "needed", type: "uint256", baseType: "uint256", components: null, arrayLength: null, arrayChildren: null }], name: "ERC20InsufficientAllowance" }, { type: "error", inputs: [{ name: "sender", type: "address", baseType: "address", components: null, arrayLength: null, arrayChildren: null }, { name: "balance", type: "uint256", baseType: "uint256", components: null, arrayLength: null, arrayChildren: null }, { name: "needed", type: "uint256", baseType: "uint256", components: null, arrayLength: null, arrayChildren: null }], name: "ERC20InsufficientBalance" }, { type: "error", inputs: [{ name: "approver", type: "address", baseType: "address", components: null, arrayLength: null, arrayChildren: null }], name: "ERC20InvalidApprover" }, { type: "error", inputs: [{ name: "receiver", type: "address", baseType: "address", components: null, arrayLength: null, arrayChildren: null }], name: "ERC20InvalidReceiver" }, { type: "error", inputs: [{ name: "sender", type: "address", baseType: "address", components: null, arrayLength: null, arrayChildren: null }], name: "ERC20InvalidSender" }, { type: "error", inputs: [{ name: "spender", type: "address", baseType: "address", components: null, arrayLength: null, arrayChildren: null }], name: "ERC20InvalidSpender" }, { type: "error", inputs: [], name: "ETHSentLessThanFee" }, { type: "error", inputs: [], name: "ETHSentLessThanSwapPlusFee" }, { type: "error", inputs: [], name: "OracleNotSet" }, { type: "error", inputs: [], name: "ReentrancyGuardReentrantCall" }, { type: "error", inputs: [{ name: "token", type: "address", baseType: "address", components: null, arrayLength: null, arrayChildren: null }], name: "SafeERC20FailedOperation" }, { type: "error", inputs: [], name: "SwapOnlyToOtherTokens" }, { type: "error", inputs: [], name: "SwapOnlyToPrivateToken" }, { type: "error", inputs: [], name: "SwapperMustNotBeReceiver" }, { type: "function", inputs: [], name: "AGE", constant: true, outputs: [{ name: "", type: "uint8", baseType: "uint8", components: null, arrayLength: null, arrayChildren: null }], stateMutability: "view", payable: false, gas: null }, { type: "function", inputs: [], name: "DENOMINATION", constant: true, outputs: [{ name: "", type: "uint24", baseType: "uint24", components: null, arrayLength: null, arrayChildren: null }], stateMutability: "view", payable: false, gas: null }, { type: "function", inputs: [], name: "ORACLE_REGISTRY", constant: true, outputs: [{ name: "", type: "address", baseType: "address", components: null, arrayLength: null, arrayChildren: null }], stateMutability: "view", payable: false, gas: null }, { type: "function", inputs: [], name: "PYTH", constant: true, outputs: [{ name: "", type: "address", baseType: "address", components: null, arrayLength: null, arrayChildren: null }], stateMutability: "view", payable: false, gas: null }, { type: "function", inputs: [{ name: "owner", type: "address", baseType: "address", components: null, arrayLength: null, arrayChildren: null }, { name: "spender", type: "address", baseType: "address", components: null, arrayLength: null, arrayChildren: null }], name: "allowance", constant: true, outputs: [{ name: "", type: "uint256", baseType: "uint256", components: null, arrayLength: null, arrayChildren: null }], stateMutability: "view", payable: false, gas: null }, { type: "function", inputs: [{ name: "spender", type: "address", baseType: "address", components: null, arrayLength: null, arrayChildren: null }, { name: "value", type: "uint256", baseType: "uint256", components: null, arrayLength: null, arrayChildren: null }], name: "approve", constant: false, outputs: [{ name: "", type: "bool", baseType: "bool", components: null, arrayLength: null, arrayChildren: null }], stateMutability: "nonpayable", payable: false, gas: null }, { type: "function", inputs: [{ name: "account", type: "address", baseType: "address", components: null, arrayLength: null, arrayChildren: null }], name: "balanceOf", constant: true, outputs: [{ name: "", type: "uint256", baseType: "uint256", components: null, arrayLength: null, arrayChildren: null }], stateMutability: "view", payable: false, gas: null }, { type: "function", inputs: [{ name: "stable", type: "address", baseType: "address", components: null, arrayLength: null, arrayChildren: null }], name: "chainStables", constant: true, outputs: [{ name: "isStable", type: "bool", baseType: "bool", components: null, arrayLength: null, arrayChildren: null }], stateMutability: "view", payable: false, gas: null }, { type: "function", inputs: [], name: "decimals", constant: true, outputs: [{ name: "", type: "uint8", baseType: "uint8", components: null, arrayLength: null, arrayChildren: null }], stateMutability: "view", payable: false, gas: null }, { type: "function", inputs: [{ name: "updateData", type: "bytes[]", baseType: "array", components: null, arrayLength: -1, arrayChildren: { name: "", type: "bytes", baseType: "bytes", components: null, arrayLength: null, arrayChildren: null } }], name: "getOracleUpdateFee", constant: true, outputs: [{ name: "", type: "uint256", baseType: "uint256", components: null, arrayLength: null, arrayChildren: null }], stateMutability: "view", payable: false, gas: null }, { type: "function", inputs: [], name: "name", constant: true, outputs: [{ name: "", type: "string", baseType: "string", components: null, arrayLength: null, arrayChildren: null }], stateMutability: "view", payable: false, gas: null }, { type: "function", inputs: [{ name: "swapParams", type: "tuple", baseType: "tuple", components: [{ name: "assetToSwapToOrFrom", type: "address", baseType: "address", components: null, arrayLength: null, arrayChildren: null }, { name: "amountToSwapToOrFrom", type: "uint256", baseType: "uint256", components: null, arrayLength: null, arrayChildren: null }, { name: "receiver", type: "address", baseType: "address", components: null, arrayLength: null, arrayChildren: null }, { name: "updateData", type: "bytes[]", baseType: "array", components: null, arrayLength: -1, arrayChildren: { name: "", type: "bytes", baseType: "bytes", components: null, arrayLength: null, arrayChildren: null } }], arrayLength: null, arrayChildren: null }], name: "swapFromPrivateToken", constant: false, outputs: [], stateMutability: "payable", payable: true, gas: null }, { type: "function", inputs: [{ name: "swapParams", type: "tuple", baseType: "tuple", components: [{ name: "assetToSwapToOrFrom", type: "address", baseType: "address", components: null, arrayLength: null, arrayChildren: null }, { name: "amountToSwapToOrFrom", type: "uint256", baseType: "uint256", components: null, arrayLength: null, arrayChildren: null }, { name: "receiver", type: "address", baseType: "address", components: null, arrayLength: null, arrayChildren: null }, { name: "updateData", type: "bytes[]", baseType: "array", components: null, arrayLength: -1, arrayChildren: { name: "", type: "bytes", baseType: "bytes", components: null, arrayLength: null, arrayChildren: null } }], arrayLength: null, arrayChildren: null }], name: "swapToPrivateToken", constant: false, outputs: [], stateMutability: "payable", payable: true, gas: null }, { type: "function", inputs: [], name: "symbol", constant: true, outputs: [{ name: "", type: "string", baseType: "string", components: null, arrayLength: null, arrayChildren: null }], stateMutability: "view", payable: false, gas: null }, { type: "function", inputs: [], name: "totalSupply", constant: true, outputs: [{ name: "", type: "uint256", baseType: "uint256", components: null, arrayLength: null, arrayChildren: null }], stateMutability: "view", payable: false, gas: null }, { type: "function", inputs: [{ name: "to", type: "address", baseType: "address", components: null, arrayLength: null, arrayChildren: null }, { name: "value", type: "uint256", baseType: "uint256", components: null, arrayLength: null, arrayChildren: null }], name: "transfer", constant: false, outputs: [{ name: "", type: "bool", baseType: "bool", components: null, arrayLength: null, arrayChildren: null }], stateMutability: "nonpayable", payable: false, gas: null }, { type: "function", inputs: [{ name: "from", type: "address", baseType: "address", components: null, arrayLength: null, arrayChildren: null }, { name: "to", type: "address", baseType: "address", components: null, arrayLength: null, arrayChildren: null }, { name: "value", type: "uint256", baseType: "uint256", components: null, arrayLength: null, arrayChildren: null }], name: "transferFrom", constant: false, outputs: [{ name: "", type: "bool", baseType: "bool", components: null, arrayLength: null, arrayChildren: null }], stateMutability: "nonpayable", payable: false, gas: null }, { type: "fallback", inputs: [], payable: true }];
+
 // src/config/mainnet.ts
 var mainnetConfig = {};
 var mainnet_default = mainnetConfig;
@@ -60,74 +69,16 @@ var chains = [
   import_chains.baseSepolia,
   import_chains.bscTestnet,
   import_chains.optimismSepolia,
-  import_chains.polygonAmoy,
   import_chains.sepolia
 ];
 
 // src/testnets/arbitrum-sepolia/index.ts
-var import_chains6 = require("wagmi/chains");
+var import_chains4 = require("wagmi/chains");
 
-// src/json/deployments.json
-var deployments_default = {
-  "97": {
-    addresses: {
-      address: "0x7ED93B46FbCEc7E040a51aF7E69235e9C6d86ED1",
-      usdc: "0x4B55d0896e7C85cC570340EC018237C3b79d5b04",
-      usdt: "0x1999531D8Bccaf86141D75d14ee185268a378ed8",
-      dai: "0x443FB8343c1B51719F4e3c567909bA7edb128e21"
-    }
-  },
-  "43113": {
-    addresses: {
-      address: "0xc01E5acd0a3d51aBCe81d4352817f5E78C5B2d51",
-      usdc: "0x30D3bd3153f85B06aD296fD26E83bcd2b47AD499",
-      usdt: "0x6f0bE0bc2442918d7A7f2ce06c18a42038eA6a31",
-      dai: "0xFa3f0d39b306269BC03607f42C8db01E5cC0fec4"
-    }
-  },
-  "80002": {
-    addresses: {
-      address: "0xacdea67ECdecc6a16C6cB7CC90d7974829Aeb4D9",
-      usdc: "0xdD8ADA866BFa6C0214B440ce1cC47C60939c1C86",
-      usdt: "0x7ED93B46FbCEc7E040a51aF7E69235e9C6d86ED1",
-      dai: "0x4B55d0896e7C85cC570340EC018237C3b79d5b04"
-    }
-  },
-  "84532": {
-    addresses: {
-      address: "0xc01E5acd0a3d51aBCe81d4352817f5E78C5B2d51",
-      usdc: "0x30D3bd3153f85B06aD296fD26E83bcd2b47AD499",
-      usdt: "0x6f0bE0bc2442918d7A7f2ce06c18a42038eA6a31",
-      dai: "0xFa3f0d39b306269BC03607f42C8db01E5cC0fec4"
-    }
-  },
-  "421614": {
-    addresses: {
-      address: "0x37c90de279C84C370D8041A715c09d09D8579ffc",
-      usdc: "0xAA9c1CcaD617Cd3Ffc8E94F45869D9F1D0e3EF31",
-      usdt: "0x1EfeF29C2e3f15D1DAD2947224753da2B0b3D1B8",
-      dai: "0x518783e20Cc8f0e013077aBa99550CDfF82d6578"
-    }
-  },
-  "11155111": {
-    addresses: {
-      address: "0x30D3bd3153f85B06aD296fD26E83bcd2b47AD499",
-      usdc: "0x6f0bE0bc2442918d7A7f2ce06c18a42038eA6a31",
-      usdt: "0xFa3f0d39b306269BC03607f42C8db01E5cC0fec4",
-      dai: "0xA882043CB16c7145cc22D9960E19fEe6f4bc96DE"
-    }
-  },
-  "11155420": {
-    addresses: {
-      address: "0xDd42Ac2A91C0579F1EDFbA7E7ec95ffce4dBF379",
-      usdc: "0x512A3448Ac8750eC9Eb17Ad6Dc692C306B915B76",
-      usdt: "0x7548Ff3589A2C888FE48C30a8b2aDca188A1d001",
-      dai: "0xA3508ad87e4D43fF560CF75642A7245872c054ef"
-    }
-  }
-};
+// json/deployments.json
+var deployments_default = { "97": { stableTokenAddress: "0x9b296fbb61bf4426B2dc1eE093c44caBc8C065e0", oracleRegistryAddress: "0x6A6767dAf40c2961F0D17f8A91203e46dd7a5847", swapperAddress: "0x74a0FDA3cc010f707eA150667212F5ED380c940c", groth16VerifierAddress: "0x77fc28Cd8da680fB119CFd6855a948fBe0D95f61", poseidonT2Address: "0x6655144475744600BF6274a3735557d0A9221607", poseidonT3Address: "0x897Ac22D7381024DEB3097e033D1b26717a1dd75", mainAddress: "0xeD462A132F8FD14572c3f86E52C9Ca34a74E43Ff" }, "43113": { stableTokenAddress: "0x315965D14651f8E9192614171d222f2Cc37B49F1", oracleRegistryAddress: "0xF937B0E0D645419F0E9f5F1bb4c5dC3c90a9c0ae", swapperAddress: "0x39A9e3C34C5e1DEEB8304590aE784972d583F563", groth16VerifierAddress: "0x4B69C96e7d61fb3C0Db8C7D6922363080BE52B4C", poseidonT2Address: "0x7a02b6085213da873091F5b06926dc1438e09D07", poseidonT3Address: "0x3Df16eb72e427229B87ba9AbcE7ceA7E6d3091FA", mainAddress: "0x0a1840B87bb47f76365257F15710f9FDCAcA0f48" }, "84532": { stableTokenAddress: "0x37402173771cBF862abaE11be56c4280493CF209", oracleRegistryAddress: "0x3f2636c97463E53220C62E23595C7fDE3ABdd225", swapperAddress: "0xb6Fbb1E84462C0cDC9b30785382834e7743A76Ac", groth16VerifierAddress: "0x189a87b18E73a0a8a4F3F23C8b14676F0c197032", poseidonT2Address: "0x1DF0a57e9c1AaF1C81def8E569e0dCF142b0139f", poseidonT3Address: "0x5A2B1309c959CF9Eaa40D976fa71c3B55b2ad12F", mainAddress: "0x143c4c20260B0E76e148871509C4C25810C9f79E" }, "421614": { stableTokenAddress: "0xf9A6A09C9DB2e323e024C88404f19AC10FC2D2A0", oracleRegistryAddress: "0x1E4332276018E1990CC496F659A2FEeF6fC21A9d", swapperAddress: "0x57e61cBf749bC206B00cD4c291Cad627d42b2fC4", groth16VerifierAddress: "0x79885927c3d1784182Af3cFB5365214Ee5719deF", poseidonT2Address: "0xa4f76Bac5e993A477Cdb7337cF446978696B3975", poseidonT3Address: "0x05f9753c680740174347B1AF457C87E4aA02bd94", mainAddress: "0xBEef1da59d16902b4b02f13b9576900efe414259" }, "11155111": { stableTokenAddress: "0x77fc28Cd8da680fB119CFd6855a948fBe0D95f61", oracleRegistryAddress: "0x897Ac22D7381024DEB3097e033D1b26717a1dd75", swapperAddress: "0xeD462A132F8FD14572c3f86E52C9Ca34a74E43Ff", groth16VerifierAddress: "0x191eC805AC8Ab3912e57e7fc71AF10F2B2957A8D", poseidonT2Address: "0xB48B8dD5E9ca04571E7419F5084f42bF09dd32d8", poseidonT3Address: "0x94f8c136d71d4364666BdC5CecD3a96279A322c4", mainAddress: "0x22FccDbA304767EC5eaebbFBa1381501486d7129" }, "11155420": { stableTokenAddress: "0x191eC805AC8Ab3912e57e7fc71AF10F2B2957A8D", oracleRegistryAddress: "0x94f8c136d71d4364666BdC5CecD3a96279A322c4", swapperAddress: "0x22FccDbA304767EC5eaebbFBa1381501486d7129", groth16VerifierAddress: "0xA032fACd3f0fcc6F70cAfA196bB094664a05C77d", poseidonT2Address: "0xCab42b10d4c63676B4bC60eff7483Ae18d8d163A", poseidonT3Address: "0x41Fe3f30137b5b7E6022d8c71f88f50AF7D56ba4", mainAddress: "0x6c2609231BdCC0730186e1C0aec59dEE869446F0" } };
 
-// src/testnets/arbitrum-sepolia/tokens/dai.ts
+// src/testnets/arbitrum-sepolia/tokens/usdc.ts
 var import_chains2 = require("viem/chains");
 
 // src/utils/asset-imgs.ts
@@ -144,40 +95,18 @@ var AVAX_IMG = resolveAssetFile("avax");
 var BNB_IMG = resolveAssetFile("bnb");
 var MATIC_IMG = resolveAssetFile("matic");
 
-// src/testnets/arbitrum-sepolia/tokens/dai.ts
-var DAI = {
-  name: "Dai Coin",
-  chainId: import_chains2.arbitrumSepolia.id,
-  address: deployments_default[import_chains2.arbitrumSepolia.id].addresses.usdc,
-  symbol: "DAI",
-  image: DAI_IMG
-};
-var dai_default = { [DAI.address]: DAI };
-
 // src/testnets/arbitrum-sepolia/tokens/usdc.ts
-var import_chains3 = require("viem/chains");
 var USDC = {
   name: "USD Coin",
-  chainId: import_chains3.arbitrumSepolia.id,
-  address: deployments_default[import_chains3.arbitrumSepolia.id].addresses.usdc,
+  chainId: import_chains2.arbitrumSepolia.id,
+  address: deployments_default[import_chains2.arbitrumSepolia.id].stableTokenAddress,
   symbol: "USDC",
   image: USDC_IMG
 };
 var usdc_default = { [USDC.address]: USDC };
 
-// src/testnets/arbitrum-sepolia/tokens/usdt.ts
-var import_chains4 = require("viem/chains");
-var USDT = {
-  name: "Tether USD",
-  chainId: import_chains4.arbitrumSepolia.id,
-  address: deployments_default[import_chains4.arbitrumSepolia.id].addresses.usdt,
-  symbol: "USDT",
-  image: USDT_IMG
-};
-var usdt_default = { [USDT.address]: USDT };
-
 // src/testnets/arbitrum-sepolia/tokens/eth.ts
-var import_chains5 = require("viem/chains");
+var import_chains3 = require("viem/chains");
 
 // ../../node_modules/ethers/lib.esm/constants/addresses.js
 var ZeroAddress = "0x0000000000000000000000000000000000000000";
@@ -185,7 +114,7 @@ var ZeroAddress = "0x0000000000000000000000000000000000000000";
 // src/testnets/arbitrum-sepolia/tokens/eth.ts
 var ETH = {
   name: "Ether",
-  chainId: import_chains5.arbitrumSepolia.id,
+  chainId: import_chains3.arbitrumSepolia.id,
   address: ZeroAddress,
   symbol: "ETH",
   image: ETH_IMG
@@ -193,55 +122,35 @@ var ETH = {
 var eth_default = { [ETH.address]: ETH };
 
 // src/testnets/arbitrum-sepolia/index.ts
-var tokens = __spreadValues(__spreadValues(__spreadValues(__spreadValues({}, eth_default), usdc_default), usdt_default), dai_default);
+var tokens = __spreadValues(__spreadValues({}, eth_default), usdc_default);
 var arbitrumSepoliaChainConfig = {
-  [import_chains6.arbitrumSepolia.id]: {
-    attpAddress: deployments_default[import_chains6.arbitrumSepolia.id].addresses.address,
+  [import_chains4.arbitrumSepolia.id]: {
+    attpAddress: deployments_default[import_chains4.arbitrumSepolia.id].mainAddress,
+    oracleRegistryAddress: deployments_default[11155420].oracleRegistryAddress,
+    swapperAddress: deployments_default[import_chains4.arbitrumSepolia.id].swapperAddress,
     tokens: __spreadValues({}, tokens)
   }
 };
 
 // src/testnets/avalanche-fuji/index.ts
-var import_chains11 = require("wagmi/chains");
-
-// src/testnets/avalanche-fuji/tokens/dai.ts
-var import_chains7 = require("viem/chains");
-var DAI2 = {
-  name: "Dai Coin",
-  chainId: import_chains7.avalancheFuji.id,
-  address: deployments_default[import_chains7.avalancheFuji.id].addresses.usdc,
-  symbol: "DAI",
-  image: DAI_IMG
-};
-var dai_default2 = { [DAI2.address]: DAI2 };
+var import_chains7 = require("wagmi/chains");
 
 // src/testnets/avalanche-fuji/tokens/usdc.ts
-var import_chains8 = require("viem/chains");
+var import_chains5 = require("viem/chains");
 var USDC2 = {
   name: "USD Coin",
-  chainId: import_chains8.avalancheFuji.id,
-  address: deployments_default[import_chains8.avalancheFuji.id].addresses.usdc,
+  chainId: import_chains5.avalancheFuji.id,
+  address: deployments_default[import_chains5.avalancheFuji.id].stableTokenAddress,
   symbol: "USDC",
   image: USDC_IMG
 };
 var usdc_default2 = { [USDC2.address]: USDC2 };
 
-// src/testnets/avalanche-fuji/tokens/usdt.ts
-var import_chains9 = require("viem/chains");
-var USDT2 = {
-  name: "Tether USD",
-  chainId: import_chains9.avalancheFuji.id,
-  address: deployments_default[import_chains9.avalancheFuji.id].addresses.usdt,
-  symbol: "USDT",
-  image: USDT_IMG
-};
-var usdt_default2 = { [USDT2.address]: USDT2 };
-
 // src/testnets/avalanche-fuji/tokens/avax.ts
-var import_chains10 = require("viem/chains");
+var import_chains6 = require("viem/chains");
 var AVAX = {
   name: "Avax",
-  chainId: import_chains10.avalancheFuji.id,
+  chainId: import_chains6.avalancheFuji.id,
   address: ZeroAddress,
   symbol: "AVAX",
   image: AVAX_IMG
@@ -249,55 +158,35 @@ var AVAX = {
 var avax_default = { [AVAX.address]: AVAX };
 
 // src/testnets/avalanche-fuji/index.ts
-var tokens2 = __spreadValues(__spreadValues(__spreadValues(__spreadValues({}, avax_default), usdc_default2), usdt_default2), dai_default2);
+var tokens2 = __spreadValues(__spreadValues({}, avax_default), usdc_default2);
 var avalancheFujiChainConfig = {
-  [import_chains11.avalancheFuji.id]: {
-    attpAddress: deployments_default[import_chains11.avalancheFuji.id].addresses.address,
+  [import_chains7.avalancheFuji.id]: {
+    attpAddress: deployments_default[import_chains7.avalancheFuji.id].mainAddress,
+    oracleRegistryAddress: deployments_default[import_chains7.avalancheFuji.id].oracleRegistryAddress,
+    swapperAddress: deployments_default[import_chains7.avalancheFuji.id].swapperAddress,
     tokens: __spreadValues({}, tokens2)
   }
 };
 
 // src/testnets/base-sepolia/index.ts
-var import_chains16 = require("wagmi/chains");
-
-// src/testnets/base-sepolia/tokens/dai.ts
-var import_chains12 = require("viem/chains");
-var DAI3 = {
-  name: "Dai Coin",
-  chainId: import_chains12.baseSepolia.id,
-  address: deployments_default[import_chains12.baseSepolia.id].addresses.usdc,
-  symbol: "DAI",
-  image: DAI_IMG
-};
-var dai_default3 = { [DAI3.address]: DAI3 };
+var import_chains10 = require("wagmi/chains");
 
 // src/testnets/base-sepolia/tokens/usdc.ts
-var import_chains13 = require("viem/chains");
+var import_chains8 = require("viem/chains");
 var USDC3 = {
   name: "USD Coin",
-  chainId: import_chains13.baseSepolia.id,
-  address: deployments_default[import_chains13.baseSepolia.id].addresses.usdc,
+  chainId: import_chains8.baseSepolia.id,
+  address: deployments_default[import_chains8.baseSepolia.id].stableTokenAddress,
   symbol: "USDC",
   image: USDC_IMG
 };
 var usdc_default3 = { [USDC3.address]: USDC3 };
 
-// src/testnets/base-sepolia/tokens/usdt.ts
-var import_chains14 = require("viem/chains");
-var USDT3 = {
-  name: "Tether USD",
-  chainId: import_chains14.baseSepolia.id,
-  address: deployments_default[import_chains14.baseSepolia.id].addresses.usdt,
-  symbol: "USDT",
-  image: USDT_IMG
-};
-var usdt_default3 = { [USDT3.address]: USDT3 };
-
 // src/testnets/base-sepolia/tokens/eth.ts
-var import_chains15 = require("viem/chains");
+var import_chains9 = require("viem/chains");
 var ETH2 = {
   name: "Ether",
-  chainId: import_chains15.baseSepolia.id,
+  chainId: import_chains9.baseSepolia.id,
   address: ZeroAddress,
   symbol: "ETH",
   image: ETH_IMG
@@ -305,111 +194,71 @@ var ETH2 = {
 var eth_default2 = { [ETH2.address]: ETH2 };
 
 // src/testnets/base-sepolia/index.ts
-var tokens3 = __spreadValues(__spreadValues(__spreadValues(__spreadValues({}, eth_default2), usdc_default3), usdt_default3), dai_default3);
+var tokens3 = __spreadValues(__spreadValues({}, eth_default2), usdc_default3);
 var baseSepoliaChainConfig = {
-  [import_chains16.baseSepolia.id]: {
-    attpAddress: deployments_default[import_chains16.baseSepolia.id].addresses.address,
+  [import_chains10.baseSepolia.id]: {
+    attpAddress: deployments_default[import_chains10.baseSepolia.id].mainAddress,
+    oracleRegistryAddress: deployments_default[import_chains10.baseSepolia.id].oracleRegistryAddress,
+    swapperAddress: deployments_default[import_chains10.baseSepolia.id].swapperAddress,
     tokens: __spreadValues({}, tokens3)
   }
 };
 
 // src/testnets/bsc-testnet/index.ts
-var import_chains21 = require("wagmi/chains");
-
-// src/testnets/bsc-testnet/tokens/dai.ts
-var import_chains17 = require("viem/chains");
-var DAI4 = {
-  name: "Dai Coin",
-  chainId: import_chains17.bscTestnet.id,
-  address: deployments_default[import_chains17.bscTestnet.id].addresses.usdc,
-  symbol: "DAI",
-  image: DAI_IMG
-};
-var dai_default4 = { [DAI4.address]: DAI4 };
+var import_chains13 = require("wagmi/chains");
 
 // src/testnets/bsc-testnet/tokens/usdc.ts
-var import_chains18 = require("viem/chains");
+var import_chains11 = require("viem/chains");
 var USDC4 = {
   name: "USD Coin",
-  chainId: import_chains18.bscTestnet.id,
-  address: deployments_default[import_chains18.bscTestnet.id].addresses.usdc,
+  chainId: import_chains11.bscTestnet.id,
+  address: deployments_default[import_chains11.bscTestnet.id].stableTokenAddress,
   symbol: "USDC",
   image: USDC_IMG
 };
 var usdc_default4 = { [USDC4.address]: USDC4 };
 
-// src/testnets/bsc-testnet/tokens/usdt.ts
-var import_chains19 = require("viem/chains");
-var USDT4 = {
-  name: "Tether USD",
-  chainId: import_chains19.bscTestnet.id,
-  address: deployments_default[import_chains19.bscTestnet.id].addresses.usdt,
-  symbol: "USDT",
-  image: USDT_IMG
-};
-var usdt_default4 = { [USDT4.address]: USDT4 };
-
 // src/testnets/bsc-testnet/tokens/bnb.ts
-var import_chains20 = require("viem/chains");
+var import_chains12 = require("viem/chains");
 var BNB = {
-  name: "Ether",
-  chainId: import_chains20.bscTestnet.id,
+  name: "BNB",
+  chainId: import_chains12.bscTestnet.id,
   address: ZeroAddress,
-  symbol: "ETH",
+  symbol: "BNB",
   image: BNB_IMG
 };
 var bnb_default = { [BNB.address]: BNB };
 
 // src/testnets/bsc-testnet/index.ts
-var tokens4 = __spreadValues(__spreadValues(__spreadValues(__spreadValues({}, bnb_default), usdc_default4), usdt_default4), dai_default4);
+var tokens4 = __spreadValues(__spreadValues({}, bnb_default), usdc_default4);
 var bscTestnetChainConfig = {
-  [import_chains21.bscTestnet.id]: {
-    attpAddress: deployments_default[import_chains21.bscTestnet.id].addresses.address,
+  [import_chains13.bscTestnet.id]: {
+    attpAddress: deployments_default[import_chains13.bscTestnet.id].mainAddress,
+    oracleRegistryAddress: deployments_default[import_chains13.bscTestnet.id].oracleRegistryAddress,
+    swapperAddress: deployments_default[import_chains13.bscTestnet.id].swapperAddress,
     tokens: __spreadValues({}, tokens4)
   }
 };
 
 // src/testnets/optimism-sepolia/index.ts
-var import_chains26 = require("wagmi/chains");
-
-// src/testnets/optimism-sepolia/tokens/dai.ts
-var import_chains22 = require("viem/chains");
-var DAI5 = {
-  name: "Dai Coin",
-  chainId: import_chains22.optimismSepolia.id,
-  address: deployments_default[import_chains22.optimismSepolia.id].addresses.usdc,
-  symbol: "DAI",
-  image: DAI_IMG
-};
-var dai_default5 = { [DAI5.address]: DAI5 };
+var import_chains16 = require("wagmi/chains");
 
 // src/testnets/optimism-sepolia/tokens/usdc.ts
-var import_chains23 = require("viem/chains");
+var import_chains14 = require("viem/chains");
 var USDC5 = {
   name: "USD Coin",
-  chainId: import_chains23.optimismSepolia.id,
-  address: deployments_default[import_chains23.optimismSepolia.id].addresses.usdc,
+  chainId: import_chains14.optimismSepolia.id,
+  address: deployments_default[import_chains14.optimismSepolia.id].stableTokenAddress,
   symbol: "USDC",
   image: USDC_IMG
 };
 var usdc_default5 = { [USDC5.address]: USDC5 };
 
-// src/testnets/optimism-sepolia/tokens/usdt.ts
-var import_chains24 = require("viem/chains");
-var USDT5 = {
-  name: "Tether USD",
-  chainId: import_chains24.optimismSepolia.id,
-  address: deployments_default[import_chains24.optimismSepolia.id].addresses.usdt,
-  symbol: "USDT",
-  image: USDT_IMG
-};
-var usdt_default5 = { [USDT5.address]: USDT5 };
-
 // src/testnets/optimism-sepolia/tokens/eth.ts
-var import_chains25 = require("viem/chains");
+var import_chains15 = require("viem/chains");
 var ETH3 = {
   name: "Ether",
-  chainId: import_chains25.optimismSepolia.id,
+  chainId: import_chains15.optimismSepolia.id,
   address: ZeroAddress,
   symbol: "ETH",
   image: ETH_IMG
@@ -417,111 +266,35 @@ var ETH3 = {
 var eth_default3 = { [ETH3.address]: ETH3 };
 
 // src/testnets/optimism-sepolia/index.ts
-var tokens5 = __spreadValues(__spreadValues(__spreadValues(__spreadValues({}, eth_default3), usdc_default5), usdt_default5), dai_default5);
+var tokens5 = __spreadValues(__spreadValues({}, eth_default3), usdc_default5);
 var optimismSepoliaChainConfig = {
-  [import_chains26.optimismSepolia.id]: {
-    attpAddress: deployments_default[import_chains26.optimismSepolia.id].addresses.address,
+  [import_chains16.optimismSepolia.id]: {
+    attpAddress: deployments_default[import_chains16.optimismSepolia.id].mainAddress,
+    oracleRegistryAddress: deployments_default[import_chains16.optimismSepolia.id].oracleRegistryAddress,
+    swapperAddress: deployments_default[import_chains16.optimismSepolia.id].swapperAddress,
     tokens: __spreadValues({}, tokens5)
   }
 };
 
-// src/testnets/polygon-amoy/index.ts
-var import_chains31 = require("wagmi/chains");
+// src/testnets/sepolia/index.ts
+var import_chains19 = require("wagmi/chains");
 
-// src/testnets/polygon-amoy/tokens/dai.ts
-var import_chains27 = require("viem/chains");
-var DAI6 = {
-  name: "Dai Coin",
-  chainId: import_chains27.polygonAmoy.id,
-  address: deployments_default[import_chains27.polygonAmoy.id].addresses.usdc,
-  symbol: "DAI",
-  image: DAI_IMG
-};
-var dai_default6 = { [DAI6.address]: DAI6 };
-
-// src/testnets/polygon-amoy/tokens/usdc.ts
-var import_chains28 = require("viem/chains");
+// src/testnets/sepolia/tokens/usdc.ts
+var import_chains17 = require("viem/chains");
 var USDC6 = {
   name: "USD Coin",
-  chainId: import_chains28.polygonAmoy.id,
-  address: deployments_default[import_chains28.polygonAmoy.id].addresses.usdc,
+  chainId: import_chains17.sepolia.id,
+  address: deployments_default[import_chains17.sepolia.id].stableTokenAddress,
   symbol: "USDC",
   image: USDC_IMG
 };
 var usdc_default6 = { [USDC6.address]: USDC6 };
 
-// src/testnets/polygon-amoy/tokens/usdt.ts
-var import_chains29 = require("viem/chains");
-var USDT6 = {
-  name: "Tether USD",
-  chainId: import_chains29.polygonAmoy.id,
-  address: deployments_default[import_chains29.polygonAmoy.id].addresses.usdt,
-  symbol: "USDT",
-  image: USDT_IMG
-};
-var usdt_default6 = { [USDT6.address]: USDT6 };
-
-// src/testnets/polygon-amoy/tokens/matic.ts
-var import_chains30 = require("viem/chains");
-var MATIC = {
-  name: "Ether",
-  chainId: import_chains30.polygonAmoy.id,
-  address: ZeroAddress,
-  symbol: "ETH",
-  image: MATIC_IMG
-};
-var matic_default = { [MATIC.address]: MATIC };
-
-// src/testnets/polygon-amoy/index.ts
-var tokens6 = __spreadValues(__spreadValues(__spreadValues(__spreadValues({}, matic_default), usdc_default6), usdt_default6), dai_default6);
-var polygonAmoyChainConfig = {
-  [import_chains31.polygonAmoy.id]: {
-    attpAddress: deployments_default[import_chains31.polygonAmoy.id].addresses.address,
-    tokens: __spreadValues({}, tokens6)
-  }
-};
-
-// src/testnets/sepolia/index.ts
-var import_chains36 = require("wagmi/chains");
-
-// src/testnets/sepolia/tokens/dai.ts
-var import_chains32 = require("viem/chains");
-var DAI7 = {
-  name: "Dai Coin",
-  chainId: import_chains32.sepolia.id,
-  address: deployments_default[import_chains32.sepolia.id].addresses.usdc,
-  symbol: "DAI",
-  image: DAI_IMG
-};
-var dai_default7 = { [DAI7.address]: DAI7 };
-
-// src/testnets/sepolia/tokens/usdc.ts
-var import_chains33 = require("viem/chains");
-var USDC7 = {
-  name: "USD Coin",
-  chainId: import_chains33.sepolia.id,
-  address: deployments_default[import_chains33.sepolia.id].addresses.usdc,
-  symbol: "USDC",
-  image: USDC_IMG
-};
-var usdc_default7 = { [USDC7.address]: USDC7 };
-
-// src/testnets/sepolia/tokens/usdt.ts
-var import_chains34 = require("viem/chains");
-var USDT7 = {
-  name: "Tether USD",
-  chainId: import_chains34.sepolia.id,
-  address: deployments_default[import_chains34.sepolia.id].addresses.usdt,
-  symbol: "USDT",
-  image: USDT_IMG
-};
-var usdt_default7 = { [USDT7.address]: USDT7 };
-
 // src/testnets/sepolia/tokens/eth.ts
-var import_chains35 = require("viem/chains");
+var import_chains18 = require("viem/chains");
 var ETH4 = {
   name: "Ether",
-  chainId: import_chains35.sepolia.id,
+  chainId: import_chains18.sepolia.id,
   address: ZeroAddress,
   symbol: "ETH",
   image: ETH_IMG
@@ -529,518 +302,28 @@ var ETH4 = {
 var eth_default4 = { [ETH4.address]: ETH4 };
 
 // src/testnets/sepolia/index.ts
-var tokens7 = __spreadValues(__spreadValues(__spreadValues(__spreadValues({}, eth_default4), usdc_default7), usdt_default7), dai_default7);
+var tokens6 = __spreadValues(__spreadValues({}, eth_default4), usdc_default6);
 var sepoliaChainConfig = {
-  [import_chains36.sepolia.id]: {
-    attpAddress: deployments_default[import_chains36.sepolia.id].addresses.address,
-    tokens: __spreadValues({}, tokens7)
+  [import_chains19.sepolia.id]: {
+    attpAddress: deployments_default[import_chains19.sepolia.id].mainAddress,
+    oracleRegistryAddress: deployments_default[import_chains19.sepolia.id].oracleRegistryAddress,
+    swapperAddress: deployments_default[import_chains19.sepolia.id].swapperAddress,
+    tokens: __spreadValues({}, tokens6)
   }
 };
 
 // src/config/testnet.ts
 var testnetConfig = {
   chains,
-  chainsConfig: __spreadValues(__spreadValues(__spreadValues(__spreadValues(__spreadValues(__spreadValues(__spreadValues({}, avalancheFujiChainConfig), arbitrumSepoliaChainConfig), baseSepoliaChainConfig), bscTestnetChainConfig), optimismSepoliaChainConfig), polygonAmoyChainConfig), sepoliaChainConfig)
+  chainsConfig: __spreadValues(__spreadValues(__spreadValues(__spreadValues(__spreadValues(__spreadValues({}, avalancheFujiChainConfig), arbitrumSepoliaChainConfig), baseSepoliaChainConfig), bscTestnetChainConfig), optimismSepoliaChainConfig), sepoliaChainConfig)
 };
 var testnet_default = testnetConfig;
-
-// src/json/abi.json
-var abi = [
-  {
-    type: "constructor",
-    inputs: [
-      {
-        name: "initLeaf",
-        type: "bytes32",
-        baseType: "bytes32",
-        components: null,
-        arrayLength: null,
-        arrayChildren: null
-      },
-      {
-        name: "_verifier",
-        type: "address",
-        baseType: "address",
-        components: null,
-        arrayLength: null,
-        arrayChildren: null
-      }
-    ],
-    payable: false,
-    gas: null
-  },
-  {
-    type: "error",
-    inputs: [
-      {
-        name: "ethSent",
-        type: "uint256",
-        baseType: "uint256",
-        components: null,
-        arrayLength: null,
-        arrayChildren: null
-      },
-      {
-        name: "deposit",
-        type: "uint256",
-        baseType: "uint256",
-        components: null,
-        arrayLength: null,
-        arrayChildren: null
-      }
-    ],
-    name: "ETHSentLessThanDeposit"
-  },
-  {
-    type: "error",
-    inputs: [
-      {
-        name: "leaf",
-        type: "bytes32",
-        baseType: "bytes32",
-        components: null,
-        arrayLength: null,
-        arrayChildren: null
-      }
-    ],
-    name: "KeyAlreadyUsed"
-  },
-  {
-    type: "error",
-    inputs: [
-      {
-        name: "nullifier",
-        type: "uint256",
-        baseType: "uint256",
-        components: null,
-        arrayLength: null,
-        arrayChildren: null
-      }
-    ],
-    name: "NullifierUsed"
-  },
-  {
-    type: "error",
-    inputs: [],
-    name: "ProofNotVerified"
-  },
-  {
-    type: "error",
-    inputs: [],
-    name: "ReentrancyGuardReentrantCall"
-  },
-  {
-    type: "error",
-    inputs: [
-      {
-        name: "root",
-        type: "bytes32",
-        baseType: "bytes32",
-        components: null,
-        arrayLength: null,
-        arrayChildren: null
-      }
-    ],
-    name: "RootNotInHistory"
-  },
-  {
-    type: "error",
-    inputs: [
-      {
-        name: "token",
-        type: "address",
-        baseType: "address",
-        components: null,
-        arrayLength: null,
-        arrayChildren: null
-      }
-    ],
-    name: "SafeERC20FailedOperation"
-  },
-  {
-    type: "error",
-    inputs: [
-      {
-        name: "withdrawal",
-        type: "uint256",
-        baseType: "uint256",
-        components: null,
-        arrayLength: null,
-        arrayChildren: null
-      }
-    ],
-    name: "WithdrawalExceedsMax"
-  },
-  {
-    type: "event",
-    inputs: [
-      {
-        name: "leaf",
-        type: "bytes32",
-        baseType: "bytes32",
-        indexed: true,
-        components: null,
-        arrayLength: null,
-        arrayChildren: null
-      }
-    ],
-    name: "DepositAdded",
-    anonymous: false
-  },
-  {
-    type: "function",
-    inputs: [
-      {
-        name: "commitment",
-        type: "bytes32",
-        baseType: "bytes32",
-        components: null,
-        arrayLength: null,
-        arrayChildren: null
-      },
-      {
-        name: "asset",
-        type: "address",
-        baseType: "address",
-        components: null,
-        arrayLength: null,
-        arrayChildren: null
-      },
-      {
-        name: "amount",
-        type: "uint256",
-        baseType: "uint256",
-        components: null,
-        arrayLength: null,
-        arrayChildren: null
-      }
-    ],
-    name: "deposit",
-    constant: false,
-    outputs: [],
-    stateMutability: "payable",
-    payable: true,
-    gas: null
-  },
-  {
-    type: "function",
-    inputs: [
-      {
-        name: "standardizedKey",
-        type: "bytes32",
-        baseType: "bytes32",
-        components: null,
-        arrayLength: null,
-        arrayChildren: null
-      }
-    ],
-    name: "getDepositDelta",
-    constant: true,
-    outputs: [
-      {
-        name: "",
-        type: "tuple",
-        baseType: "tuple",
-        components: [
-          {
-            name: "info",
-            type: "tuple",
-            baseType: "tuple",
-            components: [
-              {
-                name: "depositor",
-                type: "address",
-                baseType: "address",
-                components: null,
-                arrayLength: null,
-                arrayChildren: null
-              },
-              {
-                name: "asset",
-                type: "address",
-                baseType: "address",
-                components: null,
-                arrayLength: null,
-                arrayChildren: null
-              },
-              {
-                name: "amountAfterDeposit",
-                type: "uint256",
-                baseType: "uint256",
-                components: null,
-                arrayLength: null,
-                arrayChildren: null
-              }
-            ],
-            arrayLength: null,
-            arrayChildren: null
-          },
-          {
-            name: "uniqueDeposits",
-            type: "uint256",
-            baseType: "uint256",
-            components: null,
-            arrayLength: null,
-            arrayChildren: null
-          },
-          {
-            name: "currentDeposit",
-            type: "uint256",
-            baseType: "uint256",
-            components: null,
-            arrayLength: null,
-            arrayChildren: null
-          }
-        ],
-        arrayLength: null,
-        arrayChildren: null
-      }
-    ],
-    stateMutability: "view",
-    payable: false,
-    gas: null
-  },
-  {
-    type: "function",
-    inputs: [],
-    name: "getLast64Roots",
-    constant: true,
-    outputs: [
-      {
-        name: "",
-        type: "bytes32[64]",
-        baseType: "array",
-        components: null,
-        arrayLength: 64,
-        arrayChildren: {
-          name: "",
-          type: "bytes32",
-          baseType: "bytes32",
-          components: null,
-          arrayLength: null,
-          arrayChildren: null
-        }
-      }
-    ],
-    stateMutability: "view",
-    payable: false,
-    gas: null
-  },
-  {
-    type: "function",
-    inputs: [],
-    name: "length",
-    constant: true,
-    outputs: [
-      {
-        name: "",
-        type: "uint40",
-        baseType: "uint40",
-        components: null,
-        arrayLength: null,
-        arrayChildren: null
-      }
-    ],
-    stateMutability: "view",
-    payable: false,
-    gas: null
-  },
-  {
-    type: "function",
-    inputs: [],
-    name: "root",
-    constant: true,
-    outputs: [
-      {
-        name: "",
-        type: "bytes32",
-        baseType: "bytes32",
-        components: null,
-        arrayLength: null,
-        arrayChildren: null
-      }
-    ],
-    stateMutability: "view",
-    payable: false,
-    gas: null
-  },
-  {
-    type: "function",
-    inputs: [
-      {
-        name: "user",
-        type: "address",
-        baseType: "address",
-        components: null,
-        arrayLength: null,
-        arrayChildren: null
-      },
-      {
-        name: "asset",
-        type: "address",
-        baseType: "address",
-        components: null,
-        arrayLength: null,
-        arrayChildren: null
-      }
-    ],
-    name: "userHasDeposited",
-    constant: true,
-    outputs: [
-      {
-        name: "",
-        type: "bool",
-        baseType: "bool",
-        components: null,
-        arrayLength: null,
-        arrayChildren: null
-      }
-    ],
-    stateMutability: "view",
-    payable: false,
-    gas: null
-  },
-  {
-    type: "function",
-    inputs: [
-      {
-        name: "root",
-        type: "bytes32",
-        baseType: "bytes32",
-        components: null,
-        arrayLength: null,
-        arrayChildren: null
-      },
-      {
-        name: "withdrawalKey",
-        type: "bytes",
-        baseType: "bytes",
-        components: null,
-        arrayLength: null,
-        arrayChildren: null
-      },
-      {
-        name: "pA",
-        type: "uint256[2]",
-        baseType: "array",
-        components: null,
-        arrayLength: 2,
-        arrayChildren: {
-          name: "",
-          type: "uint256",
-          baseType: "uint256",
-          components: null,
-          arrayLength: null,
-          arrayChildren: null
-        }
-      },
-      {
-        name: "pB",
-        type: "uint256[2][2]",
-        baseType: "array",
-        components: null,
-        arrayLength: 2,
-        arrayChildren: {
-          name: "",
-          type: "uint256[2]",
-          baseType: "array",
-          components: null,
-          arrayLength: 2,
-          arrayChildren: {
-            name: "",
-            type: "uint256",
-            baseType: "uint256",
-            components: null,
-            arrayLength: null,
-            arrayChildren: null
-          }
-        }
-      },
-      {
-        name: "pC",
-        type: "uint256[2]",
-        baseType: "array",
-        components: null,
-        arrayLength: 2,
-        arrayChildren: {
-          name: "",
-          type: "uint256",
-          baseType: "uint256",
-          components: null,
-          arrayLength: null,
-          arrayChildren: null
-        }
-      },
-      {
-        name: "nullifier",
-        type: "uint256",
-        baseType: "uint256",
-        components: null,
-        arrayLength: null,
-        arrayChildren: null
-      },
-      {
-        name: "recipient",
-        type: "address",
-        baseType: "address",
-        components: null,
-        arrayLength: null,
-        arrayChildren: null
-      },
-      {
-        name: "amount",
-        type: "uint256",
-        baseType: "uint256",
-        components: null,
-        arrayLength: null,
-        arrayChildren: null
-      }
-    ],
-    name: "withdraw",
-    constant: false,
-    outputs: [],
-    stateMutability: "nonpayable",
-    payable: false,
-    gas: null
-  },
-  {
-    type: "function",
-    inputs: [
-      {
-        name: "withdrawalKeyHash",
-        type: "bytes",
-        baseType: "bytes",
-        components: null,
-        arrayLength: null,
-        arrayChildren: null
-      }
-    ],
-    name: "withdrawals",
-    constant: true,
-    outputs: [
-      {
-        name: "amountWithdrawn",
-        type: "uint256",
-        baseType: "uint256",
-        components: null,
-        arrayLength: null,
-        arrayChildren: null
-      }
-    ],
-    stateMutability: "view",
-    payable: false,
-    gas: null
-  },
-  {
-    type: "fallback",
-    inputs: [],
-    payable: true
-  }
-];
 
 // src/index.ts
 var attpConfig = {
   attpAbi: abi,
+  oracleRegistryAbi: abi2,
+  swapperAbi: abi3,
   mainnetConfig: mainnet_default,
   testnetConfig: testnet_default,
   AVAX_IMG,

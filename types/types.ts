@@ -1,5 +1,9 @@
 import { Token } from "./token"
 
-export type AttpAddress = string
+export type Addresses = {
+    attpAddress: string,
+    oracleRegistryAddress: string,
+    swapperAddress: string
+}
 export type Tokens = Record<string, Token>
-export type ChainConfig = Record<number, Record<string, string | Tokens>>
+export type ChainConfig = Record<number, Addresses | Record<string, string | Tokens>>

@@ -5,7 +5,6 @@ import { avalancheFujiChainConfig } from "../testnets/avalanche-fuji"
 import { baseSepoliaChainConfig } from "../testnets/base-sepolia"
 import { bscTestnetChainConfig } from "../testnets/bsc-testnet"
 import { optimismSepoliaChainConfig } from "../testnets/optimism-sepolia"
-import { polygonAmoyChainConfig } from "../testnets/polygon-amoy"
 import { sepoliaChainConfig } from "../testnets/sepolia"
 
 const testnetConfig: NetworkConfig = {
@@ -16,7 +15,6 @@ const testnetConfig: NetworkConfig = {
         ...baseSepoliaChainConfig,
         ...bscTestnetChainConfig,
         ...optimismSepoliaChainConfig,
-        ...polygonAmoyChainConfig,
         ...sepoliaChainConfig
     }
 }

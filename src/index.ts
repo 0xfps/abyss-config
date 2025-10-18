@@ -1,6 +1,7 @@
+import { attpAbi, oracleRegistryAbi, swapperAbi } from "./abis";
 import mainnetConfig from "./config/mainnet";
 import testnetConfig from "./config/testnet";
-import { abi as attpAbi } from "./json/abi.json";
+
 import {
     AVAX_IMG,
     BNB_IMG,
@@ -14,6 +15,8 @@ import {
 
 const attpConfig = {
     attpAbi,
+    oracleRegistryAbi,
+    swapperAbi,
     mainnetConfig,
     testnetConfig,
     AVAX_IMG,

@@ -1,21 +1,19 @@
 import { avalancheFuji } from "wagmi/chains"
 import { ChainConfig, Tokens } from "../../../types/types";
-import deployments from "../../json/deployments.json"
-import dai from "./tokens/dai";
+import deployments from "../../../json/deployments.json"
 import usdc from "./tokens/usdc";
-import usdt from "./tokens/usdt";
 import avax from "./tokens/avax";
 
 const tokens: Tokens = {
     ...avax,
-    ...usdc,
-    ...usdt,
-    ...dai
+    ...usdc
 }
 
 export const avalancheFujiChainConfig: ChainConfig = {
     [avalancheFuji.id]: {
-        attpAddress: deployments[avalancheFuji.id].addresses.address,
+        attpAddress: deployments[avalancheFuji.id].mainAddress,
+        oracleRegistryAddress: deployments[avalancheFuji.id].oracleRegistryAddress,
+        swapperAddress: deployments[avalancheFuji.id].swapperAddress,
         tokens: {
             ...tokens
         }

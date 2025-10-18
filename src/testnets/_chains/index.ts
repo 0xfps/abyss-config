@@ -5,7 +5,6 @@ import {
     baseSepolia,
     bscTestnet,
     optimismSepolia,
-    polygonAmoy,
     sepolia
 } from "viem/chains";
 
@@ -15,6 +14,5 @@ export const chains: Chain[] = [
     baseSepolia,
     bscTestnet,
     optimismSepolia,
-    polygonAmoy,
     sepolia
 ]

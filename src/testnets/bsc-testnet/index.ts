@@ -1,21 +1,19 @@
 import { bscTestnet } from "wagmi/chains"
 import { ChainConfig, Tokens } from "../../../types/types";
-import deployments from "../../json/deployments.json"
-import dai from "./tokens/dai";
+import deployments from "../../../json/deployments.json"
 import usdc from "./tokens/usdc";
-import usdt from "./tokens/usdt";
 import bnb from "./tokens/bnb";
 
 const tokens: Tokens = {
     ...bnb,
-    ...usdc,
-    ...usdt,
-    ...dai
+    ...usdc
 }
 
 export const bscTestnetChainConfig: ChainConfig = {
     [bscTestnet.id]: {
-        attpAddress: deployments[bscTestnet.id].addresses.address,
+        attpAddress: deployments[bscTestnet.id].mainAddress,
+        oracleRegistryAddress: deployments[bscTestnet.id].oracleRegistryAddress,
+        swapperAddress: deployments[bscTestnet.id].swapperAddress,
         tokens: {
             ...tokens
         }

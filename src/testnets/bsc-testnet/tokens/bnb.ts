@@ -4,10 +4,10 @@ import { ZeroAddress } from "ethers";
 import { BNB_IMG } from "../../../utils/asset-imgs";
 
 const BNB: Token = {
-    name: "Ether",
+    name: "BNB",
     chainId: bscTestnet.id,
     address: ZeroAddress,
-    symbol: "ETH",
+    symbol: "BNB",
     image: BNB_IMG
 }
 
