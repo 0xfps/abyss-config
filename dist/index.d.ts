@@ -12,6 +12,7 @@ type Addresses = {
     attpAddress: string;
     oracleRegistryAddress: string;
     swapperAddress: string;
+    blockNumber: string;
 };
 type Tokens = Record<string, Token>;
 type ChainConfig = Record<number, Addresses | Record<string, string | Tokens>>;

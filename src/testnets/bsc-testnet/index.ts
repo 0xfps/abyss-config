@@ -14,6 +14,7 @@ export const bscTestnetChainConfig: ChainConfig = {
         attpAddress: deployments[bscTestnet.id].mainAddress,
         oracleRegistryAddress: deployments[bscTestnet.id].oracleRegistryAddress,
         swapperAddress: deployments[bscTestnet.id].swapperAddress,
+        blockNumber: deployments[bscTestnet.id].blockNumber,
         tokens: {
             ...tokens
         }

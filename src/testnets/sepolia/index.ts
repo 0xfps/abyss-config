@@ -14,6 +14,7 @@ export const sepoliaChainConfig: ChainConfig = {
         attpAddress: deployments[sepolia.id].mainAddress,
         oracleRegistryAddress: deployments[sepolia.id].oracleRegistryAddress,
         swapperAddress: deployments[sepolia.id].swapperAddress,
+        blockNumber: deployments[sepolia.id].blockNumber,
         tokens: {
             ...tokens
         }

@@ -14,6 +14,7 @@ export const avalancheFujiChainConfig: ChainConfig = {
         attpAddress: deployments[avalancheFuji.id].mainAddress,
         oracleRegistryAddress: deployments[avalancheFuji.id].oracleRegistryAddress,
         swapperAddress: deployments[avalancheFuji.id].swapperAddress,
+        blockNumber: deployments[avalancheFuji.id].blockNumber,
         tokens: {
             ...tokens
         }
