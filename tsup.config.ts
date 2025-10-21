@@ -8,4 +8,7 @@ export default defineConfig({
     sourcemap: true,
     clean: true,
     external: ["*.svg"],
+    loader: {
+        ".svg": "text"
+    }
 });

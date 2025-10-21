@@ -3,6 +3,7 @@ import { ChainConfig, Tokens } from "../../../types/types";
 import deployments from "../../../json/deployments.json"
 import usdc from "./tokens/usdc";
 import eth from "./tokens/eth";
+import { AVAX_IMG } from "../../utils/asset-imgs";
 
 const tokens: Tokens = {
     ...eth,

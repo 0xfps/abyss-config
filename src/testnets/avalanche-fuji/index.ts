@@ -3,6 +3,7 @@ import { ChainConfig, Tokens } from "../../../types/types";
 import deployments from "../../../json/deployments.json"
 import usdc from "./tokens/usdc";
 import avax from "./tokens/avax";
+import { AVAX_IMG } from "../../utils/asset-imgs";
 
 const tokens: Tokens = {
     ...avax,
@@ -15,6 +16,7 @@ export const avalancheFujiChainConfig: ChainConfig = {
         oracleRegistryAddress: deployments[avalancheFuji.id].oracleRegistryAddress,
         swapperAddress: deployments[avalancheFuji.id].swapperAddress,
         blockNumber: deployments[avalancheFuji.id].blockNumber,
+        image: AVAX_IMG,
         tokens: {
             ...tokens
         }
