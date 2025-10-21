@@ -3,7 +3,7 @@ import { ChainConfig, Tokens } from "../../../types/types";
 import deployments from "../../../json/deployments.json"
 import usdc from "./tokens/usdc";
 import eth from "./tokens/eth";
-import { AVAX_IMG } from "../../utils/asset-imgs";
+import { ARBITRUM_IMG, AVAX_IMG } from "../../utils/asset-imgs";
 
 const tokens: Tokens = {
     ...eth,
@@ -16,6 +16,7 @@ export const arbitrumSepoliaChainConfig: ChainConfig = {
         oracleRegistryAddress: deployments[11155420].oracleRegistryAddress,
         swapperAddress: deployments[arbitrumSepolia.id].swapperAddress,
         blockNumber: deployments[arbitrumSepolia.id].blockNumber,
+        image: ARBITRUM_IMG,
         tokens: {
             ...tokens
         }

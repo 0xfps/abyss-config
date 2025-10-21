@@ -3,6 +3,7 @@ import { ChainConfig, Tokens } from "../../../types/types";
 import deployments from "../../../json/deployments.json"
 import usdc from "./tokens/usdc";
 import bnb from "./tokens/bnb";
+import { BSC_IMG } from "../../utils/asset-imgs";
 
 const tokens: Tokens = {
     ...bnb,
@@ -15,6 +16,7 @@ export const bscTestnetChainConfig: ChainConfig = {
         oracleRegistryAddress: deployments[bscTestnet.id].oracleRegistryAddress,
         swapperAddress: deployments[bscTestnet.id].swapperAddress,
         blockNumber: deployments[bscTestnet.id].blockNumber,
+        image: BSC_IMG,
         tokens: {
             ...tokens
         }

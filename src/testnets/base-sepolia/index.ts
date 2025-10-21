@@ -3,6 +3,7 @@ import { ChainConfig, Tokens } from "../../../types/types";
 import deployments from "../../../json/deployments.json"
 import usdc from "./tokens/usdc";
 import eth from "./tokens/eth";
+import { BASE_IMG } from "../../utils/asset-imgs";
 
 const tokens: Tokens = {
     ...eth,
@@ -15,6 +16,7 @@ export const baseSepoliaChainConfig: ChainConfig = {
         oracleRegistryAddress: deployments[baseSepolia.id].oracleRegistryAddress,
         swapperAddress: deployments[baseSepolia.id].swapperAddress,
         blockNumber: deployments[baseSepolia.id].blockNumber,
+        image: BASE_IMG,
         tokens: {
             ...tokens
         }
