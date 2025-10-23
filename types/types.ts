@@ -6,6 +6,7 @@ export type Addresses = {
     swapperAddress: string
     blockNumber: string,
     image: string
+    tokens: Tokens
 }
 export type Tokens = Record<string, Token>
-export type ChainConfig = Record<number, Addresses | Record<string, string | Tokens>>
+export type ChainConfig = Record<number, Addresses>

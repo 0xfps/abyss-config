@@ -14,9 +14,10 @@ type Addresses = {
     swapperAddress: string;
     blockNumber: string;
     image: string;
+    tokens: Tokens;
 };
 type Tokens = Record<string, Token>;
-type ChainConfig = Record<number, Addresses | Record<string, string | Tokens>>;
+type ChainConfig = Record<number, Addresses>;
 
 type NetworkConfig = {
     chains: Chain[];
@@ -492,4 +493,4 @@ declare const attpConfig: {
     USDT_IMG: string;
 };
 
-export { attpConfig as default };
+export { type Token, attpConfig as default };

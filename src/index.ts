@@ -1,6 +1,7 @@
 import { attpAbi, oracleRegistryAbi, swapperAbi } from "./abis";
 import mainnetConfig from "./config/mainnet";
 import testnetConfig from "./config/testnet";
+import { Token } from "../types/token";
 
 import {
     AVAX_IMG,
@@ -29,4 +30,5 @@ const attpConfig = {
     USDT_IMG
 }
 
+export { Token }
 export default attpConfig
