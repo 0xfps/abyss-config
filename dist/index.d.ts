@@ -107,16 +107,23 @@ declare const attpConfig: {
             name: string;
             type: string;
             baseType: string;
-            components: {
+            components: null;
+            arrayLength: number;
+            arrayChildren: {
                 name: string;
                 type: string;
                 baseType: string;
-                components: null;
+                components: {
+                    name: string;
+                    type: string;
+                    baseType: string;
+                    components: null;
+                    arrayLength: null;
+                    arrayChildren: null;
+                }[];
                 arrayLength: null;
                 arrayChildren: null;
-            }[];
-            arrayLength: null;
-            arrayChildren: null;
+            };
         }[];
         name: string;
         constant: boolean;
