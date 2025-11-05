@@ -13,7 +13,7 @@ const tokens: Tokens = {
 export const arbitrumSepoliaChainConfig: ChainConfig = {
     [arbitrumSepolia.id]: {
         attpAddress: deployments[arbitrumSepolia.id].mainAddress,
-        oracleRegistryAddress: deployments[11155420].oracleRegistryAddress,
+        oracleRegistryAddress: deployments[arbitrumSepolia.id].oracleRegistryAddress,
         swapperAddress: deployments[arbitrumSepolia.id].swapperAddress,
         blockNumber: deployments[arbitrumSepolia.id].blockNumber,
         image: ARBITRUM_IMG,

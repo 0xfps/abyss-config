@@ -12,7 +12,7 @@ type Addresses = {
     attpAddress: string;
     oracleRegistryAddress: string;
     swapperAddress: string;
-    blockNumber: string;
+    blockNumber: number;
     image: string;
     tokens: Tokens;
 };

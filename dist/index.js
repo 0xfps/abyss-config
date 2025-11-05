@@ -210,7 +210,7 @@ var tokens = __spreadValues(__spreadValues({}, eth_default2), usdc_default2);
 var arbitrumSepoliaChainConfig = {
   [import_chains4.arbitrumSepolia.id]: {
     attpAddress: deployments_default[import_chains4.arbitrumSepolia.id].mainAddress,
-    oracleRegistryAddress: deployments_default[11155420].oracleRegistryAddress,
+    oracleRegistryAddress: deployments_default[import_chains4.arbitrumSepolia.id].oracleRegistryAddress,
     swapperAddress: deployments_default[import_chains4.arbitrumSepolia.id].swapperAddress,
     blockNumber: deployments_default[import_chains4.arbitrumSepolia.id].blockNumber,
     image: ARBITRUM_IMG,
