@@ -26,467 +26,189 @@ type NetworkConfig = {
 
 declare const attpConfig: {
     attpAbi: ({
-        type: string;
         inputs: {
+            internalType: string;
             name: string;
             type: string;
-            baseType: string;
-            components: null;
-            arrayLength: null;
-            arrayChildren: null;
         }[];
-        payable: boolean;
-        gas: null;
+        stateMutability: string;
+        type: string;
         name?: undefined;
         anonymous?: undefined;
-        constant?: undefined;
         outputs?: undefined;
-        stateMutability?: undefined;
     } | {
-        type: string;
         inputs: {
+            internalType: string;
             name: string;
             type: string;
-            baseType: string;
-            components: null;
-            arrayLength: null;
-            arrayChildren: null;
         }[];
         name: string;
-        payable?: undefined;
-        gas?: undefined;
+        type: string;
+        stateMutability?: undefined;
         anonymous?: undefined;
-        constant?: undefined;
         outputs?: undefined;
-        stateMutability?: undefined;
     } | {
-        type: string;
-        inputs: {
-            name: string;
-            type: string;
-            baseType: string;
-            indexed: boolean;
-            components: null;
-            arrayLength: null;
-            arrayChildren: null;
-        }[];
-        name: string;
         anonymous: boolean;
-        payable?: undefined;
-        gas?: undefined;
-        constant?: undefined;
-        outputs?: undefined;
+        inputs: {
+            indexed: boolean;
+            internalType: string;
+            name: string;
+            type: string;
+        }[];
+        name: string;
+        type: string;
         stateMutability?: undefined;
+        outputs?: undefined;
     } | {
-        type: string;
         inputs: {
+            internalType: string;
             name: string;
             type: string;
-            baseType: string;
-            components: null;
-            arrayLength: null;
-            arrayChildren: null;
         }[];
         name: string;
-        constant: boolean;
         outputs: {
+            internalType: string;
             name: string;
             type: string;
-            baseType: string;
-            components: null;
-            arrayLength: null;
-            arrayChildren: null;
         }[];
         stateMutability: string;
-        payable: boolean;
-        gas: null;
+        type: string;
         anonymous?: undefined;
     } | {
-        type: string;
         inputs: {
-            name: string;
-            type: string;
-            baseType: string;
-            components: null;
-            arrayLength: number;
-            arrayChildren: {
+            components: {
+                internalType: string;
                 name: string;
                 type: string;
-                baseType: string;
-                components: {
-                    name: string;
-                    type: string;
-                    baseType: string;
-                    components: null;
-                    arrayLength: null;
-                    arrayChildren: null;
-                }[];
-                arrayLength: null;
-                arrayChildren: null;
-            };
+            }[];
+            internalType: string;
+            name: string;
+            type: string;
         }[];
         name: string;
-        constant: boolean;
         outputs: never[];
         stateMutability: string;
-        payable: boolean;
-        gas: null;
+        type: string;
         anonymous?: undefined;
     } | {
-        type: string;
-        inputs: never[];
-        name: string;
-        constant: boolean;
-        outputs: {
-            name: string;
-            type: string;
-            baseType: string;
-            components: null;
-            arrayLength: number;
-            arrayChildren: {
-                name: string;
-                type: string;
-                baseType: string;
-                components: null;
-                arrayLength: null;
-                arrayChildren: null;
-            };
-        }[];
         stateMutability: string;
-        payable: boolean;
-        gas: null;
-        anonymous?: undefined;
-    } | {
         type: string;
-        inputs: ({
-            name: string;
-            type: string;
-            baseType: string;
-            components: null;
-            arrayLength: null;
-            arrayChildren: null;
-        } | {
-            name: string;
-            type: string;
-            baseType: string;
-            components: null;
-            arrayLength: number;
-            arrayChildren: {
-                name: string;
-                type: string;
-                baseType: string;
-                components: null;
-                arrayLength: null;
-                arrayChildren: null;
-            };
-        } | {
-            name: string;
-            type: string;
-            baseType: string;
-            components: null;
-            arrayLength: number;
-            arrayChildren: {
-                name: string;
-                type: string;
-                baseType: string;
-                components: null;
-                arrayLength: number;
-                arrayChildren: {
-                    name: string;
-                    type: string;
-                    baseType: string;
-                    components: null;
-                    arrayLength: null;
-                    arrayChildren: null;
-                };
-            };
-        })[];
-        name: string;
-        constant: boolean;
-        outputs: never[];
-        stateMutability: string;
-        payable: boolean;
-        gas: null;
-        anonymous?: undefined;
-    } | {
-        type: string;
-        inputs: never[];
-        payable: boolean;
-        gas?: undefined;
+        inputs?: undefined;
         name?: undefined;
         anonymous?: undefined;
-        constant?: undefined;
         outputs?: undefined;
-        stateMutability?: undefined;
     })[];
     oracleRegistryAbi: ({
-        type: string;
         inputs: ({
+            internalType: string;
             name: string;
             type: string;
-            baseType: string;
-            components: null;
-            arrayLength: null;
-            arrayChildren: null;
+            components?: undefined;
         } | {
-            name: string;
-            type: string;
-            baseType: string;
-            components: null;
-            arrayLength: number;
-            arrayChildren: {
+            components: {
+                internalType: string;
                 name: string;
                 type: string;
-                baseType: string;
-                components: {
-                    name: string;
-                    type: string;
-                    baseType: string;
-                    components: null;
-                    arrayLength: null;
-                    arrayChildren: null;
-                }[];
-                arrayLength: null;
-                arrayChildren: null;
-            };
+            }[];
+            internalType: string;
+            name: string;
+            type: string;
         })[];
-        payable: boolean;
-        gas: null;
-        name?: undefined;
-        constant?: undefined;
-        outputs?: undefined;
-        stateMutability?: undefined;
-    } | {
+        stateMutability: string;
         type: string;
+        name?: undefined;
+        outputs?: undefined;
+    } | {
         inputs: never[];
         name: string;
-        payable?: undefined;
-        gas?: undefined;
-        constant?: undefined;
-        outputs?: undefined;
+        type: string;
         stateMutability?: undefined;
+        outputs?: undefined;
     } | {
-        type: string;
         inputs: {
-            name: string;
-            type: string;
-            baseType: string;
-            components: null;
-            arrayLength: number;
-            arrayChildren: {
+            components: {
+                internalType: string;
                 name: string;
                 type: string;
-                baseType: string;
-                components: {
-                    name: string;
-                    type: string;
-                    baseType: string;
-                    components: null;
-                    arrayLength: null;
-                    arrayChildren: null;
-                }[];
-                arrayLength: null;
-                arrayChildren: null;
-            };
-        }[];
-        name: string;
-        constant: boolean;
-        outputs: never[];
-        stateMutability: string;
-        payable: boolean;
-        gas: null;
-    } | {
-        type: string;
-        inputs: {
+            }[];
+            internalType: string;
             name: string;
             type: string;
-            baseType: string;
-            components: null;
-            arrayLength: null;
-            arrayChildren: null;
         }[];
         name: string;
-        constant: boolean;
+        outputs: never[];
+        stateMutability: string;
+        type: string;
+    } | {
+        inputs: {
+            internalType: string;
+            name: string;
+            type: string;
+        }[];
+        name: string;
         outputs: {
+            internalType: string;
             name: string;
             type: string;
-            baseType: string;
-            components: null;
-            arrayLength: null;
-            arrayChildren: null;
         }[];
         stateMutability: string;
-        payable: boolean;
-        gas: null;
-    } | {
         type: string;
-        inputs: {
-            name: string;
-            type: string;
-            baseType: string;
-            components: null;
-            arrayLength: number;
-            arrayChildren: {
-                name: string;
-                type: string;
-                baseType: string;
-                components: null;
-                arrayLength: null;
-                arrayChildren: null;
-            };
-        }[];
-        name: string;
-        constant: boolean;
-        outputs: never[];
-        stateMutability: string;
-        payable: boolean;
-        gas: null;
     })[];
     swapperAbi: ({
+        inputs: {
+            internalType: string;
+            name: string;
+            type: string;
+        }[];
+        stateMutability: string;
         type: string;
-        inputs: ({
-            name: string;
-            type: string;
-            baseType: string;
-            components: null;
-            arrayLength: null;
-            arrayChildren: null;
-        } | {
-            name: string;
-            type: string;
-            baseType: string;
-            components: null;
-            arrayLength: number;
-            arrayChildren: {
-                name: string;
-                type: string;
-                baseType: string;
-                components: null;
-                arrayLength: null;
-                arrayChildren: null;
-            };
-        })[];
-        payable: boolean;
-        gas: null;
         name?: undefined;
-        constant?: undefined;
         outputs?: undefined;
-        stateMutability?: undefined;
     } | {
-        type: string;
         inputs: {
+            internalType: string;
             name: string;
             type: string;
-            baseType: string;
-            components: null;
-            arrayLength: null;
-            arrayChildren: null;
         }[];
         name: string;
-        payable?: undefined;
-        gas?: undefined;
-        constant?: undefined;
-        outputs?: undefined;
-        stateMutability?: undefined;
-    } | {
         type: string;
+        stateMutability?: undefined;
+        outputs?: undefined;
+    } | {
         inputs: {
+            internalType: string;
             name: string;
             type: string;
-            baseType: string;
-            components: null;
-            arrayLength: null;
-            arrayChildren: null;
         }[];
         name: string;
-        constant: boolean;
         outputs: {
+            internalType: string;
             name: string;
             type: string;
-            baseType: string;
-            components: null;
-            arrayLength: null;
-            arrayChildren: null;
         }[];
         stateMutability: string;
-        payable: boolean;
-        gas: null;
-    } | {
         type: string;
+    } | {
         inputs: {
-            name: string;
-            type: string;
-            baseType: string;
-            components: null;
-            arrayLength: number;
-            arrayChildren: {
+            components: {
+                internalType: string;
                 name: string;
                 type: string;
-                baseType: string;
-                components: null;
-                arrayLength: null;
-                arrayChildren: null;
-            };
+            }[];
+            internalType: string;
+            name: string;
+            type: string;
         }[];
         name: string;
-        constant: boolean;
-        outputs: {
-            name: string;
-            type: string;
-            baseType: string;
-            components: null;
-            arrayLength: null;
-            arrayChildren: null;
-        }[];
-        stateMutability: string;
-        payable: boolean;
-        gas: null;
-    } | {
-        type: string;
-        inputs: {
-            name: string;
-            type: string;
-            baseType: string;
-            components: ({
-                name: string;
-                type: string;
-                baseType: string;
-                components: null;
-                arrayLength: null;
-                arrayChildren: null;
-            } | {
-                name: string;
-                type: string;
-                baseType: string;
-                components: null;
-                arrayLength: number;
-                arrayChildren: {
-                    name: string;
-                    type: string;
-                    baseType: string;
-                    components: null;
-                    arrayLength: null;
-                    arrayChildren: null;
-                };
-            })[];
-            arrayLength: null;
-            arrayChildren: null;
-        }[];
-        name: string;
-        constant: boolean;
         outputs: never[];
         stateMutability: string;
-        payable: boolean;
-        gas: null;
-    } | {
         type: string;
-        inputs: never[];
-        payable: boolean;
-        gas?: undefined;
+    } | {
+        stateMutability: string;
+        type: string;
+        inputs?: undefined;
         name?: undefined;
-        constant?: undefined;
         outputs?: undefined;
-        stateMutability?: undefined;
     })[];
     mainnetConfig: {};
     testnetConfig: NetworkConfig;
