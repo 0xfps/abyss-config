@@ -75,22 +75,6 @@ declare const attpConfig: {
         type: string;
         anonymous?: undefined;
     } | {
-        inputs: {
-            components: {
-                internalType: string;
-                name: string;
-                type: string;
-            }[];
-            internalType: string;
-            name: string;
-            type: string;
-        }[];
-        name: string;
-        outputs: never[];
-        stateMutability: string;
-        type: string;
-        anonymous?: undefined;
-    } | {
         stateMutability: string;
         type: string;
         inputs?: undefined;
