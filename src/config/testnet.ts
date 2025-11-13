@@ -1,0 +1,20 @@
+import { NetworkConfig } from "../../types/network-config"
+import { chains } from "../testnets/_chains"
+import { arbitrumSepoliaChainConfig } from "../testnets/arbitrum-sepolia"
+import { avalancheFujiChainConfig } from "../testnets/avalanche-fuji"
+import { baseSepoliaChainConfig } from "../testnets/base-sepolia"
+import { optimismSepoliaChainConfig } from "../testnets/optimism-sepolia"
+import { sepoliaChainConfig } from "../testnets/sepolia"
+
+const testnetConfig: NetworkConfig = {
+    chains,
+    chainsConfig: {
+        ...avalancheFujiChainConfig,
+        ...arbitrumSepoliaChainConfig,
+        ...baseSepoliaChainConfig,
+        ...optimismSepoliaChainConfig,
+        ...sepoliaChainConfig
+    }
+}
+
+export default testnetConfig

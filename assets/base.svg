@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="128" height="128">
+<path d="M0 0 C1.093125 0.49757813 2.18625 0.99515625 3.3125 1.5078125 C10.06931076 4.87057711 15.49181938 8.80395794 20.87890625 14.08203125 C22.87547409 16.06717759 22.87547409 16.06717759 25.21484375 17.07421875 C27 18 27 18 28 21 C28.66 21.639375 29.32 22.27875 30 22.9375 C32.12020241 25.12395873 32.54229253 26.0706722 33 29 C33.6070608 31.94858104 33.79947406 32.79947406 36 35 C39.47745395 38.47745395 39.04119758 43.38189242 39.11352539 48.09936523 C39.11336951 49.58578414 39.10786705 51.0722099 39.09765625 52.55859375 C39.09553383 53.74232323 39.09553383 53.74232323 39.09336853 54.94996643 C39.08781555 57.44585115 39.07527208 59.94164285 39.0625 62.4375 C39.05747891 64.13997265 39.05291707 65.84244673 39.04882812 67.54492188 C39.03786158 71.69664988 39.02062991 75.84830922 39 80 C38.34 80 37.68 80 37 80 C36.979375 81.093125 36.95875 82.18625 36.9375 83.3125 C36.22048526 89.37453367 32.62459968 94.23695792 29 99 C28.01 99.495 28.01 99.495 27 100 C26.71125 100.639375 26.4225 101.27875 26.125 101.9375 C25 104 25 104 23.23046875 104.8671875 C20.46711277 106.27064325 18.49945155 108.12414539 16.1875 110.1875 C0.5048511 123.22133689 -17.24131531 125.35442597 -37 124 C-45.46981099 122.87259948 -52.80044543 118.77924499 -60.125 114.5859375 C-62.92947691 112.95544274 -62.92947691 112.95544274 -65.80859375 111.91015625 C-68.59238152 110.75396632 -68.78463592 109.67380097 -70 107 C-71.90336809 105.34329588 -71.90336809 105.34329588 -74 104 C-77 102 -77 102 -78 99 C-78.99 98.0409375 -78.99 98.0409375 -80 97.0625 C-82.13342004 94.86241058 -82.45306932 93.91696362 -83 91 C-83.309375 90.401875 -83.61875 89.80375 -83.9375 89.1875 C-85.3736279 86.23076608 -86.14735047 83.16698396 -87 80 C-87.66 80 -88.32 80 -89 80 C-89 74.39 -89 68.78 -89 63 C-61.94 63 -34.88 63 -7 63 C-7 61.02 -7 59.04 -7 57 C-34.06 57 -61.12 57 -89 57 C-89 51.39 -89 45.78 -89 40 C-88.34 40 -87.68 40 -87 40 C-86.979375 38.906875 -86.95875 37.81375 -86.9375 36.6875 C-86.22048526 30.62546633 -82.62459968 25.76304208 -79 21 C-78.34 20.67 -77.68 20.34 -77 20 C-76.71125 19.360625 -76.4225 18.72125 -76.125 18.0625 C-75 16 -75 16 -73.23046875 15.1328125 C-70.46711277 13.72935675 -68.49945155 11.87585461 -66.1875 9.8125 C-48.54505487 -4.85012196 -21.20081825 -9.73624534 0 0 Z M-85 33 C-84 35 -84 35 -84 35 Z M36 38 C37 40 37 40 37 40 Z M37 40 C38 43 38 43 38 43 Z M-6 57 C-6 58.98 -6 60.96 -6 63 C-5.67 63 -5.34 63 -5 63 C-5 61.02 -5 59.04 -5 57 C-5.33 57 -5.66 57 -6 57 Z M34 85 C35 87 35 87 35 87 Z " fill="#0132FF" transform="translate(89,4)"/>
+<path d="M0 0 C0.66 0.33 1.32 0.66 2 1 C1.01 1 0.02 1 -1 1 C-0.67 0.67 -0.34 0.34 0 0 Z " fill="#000FFF" transform="translate(105,114)"/>
+<path d="M0 0 C0.66 0.33 1.32 0.66 2 1 C1.01 1 0.02 1 -1 1 C-0.67 0.67 -0.34 0.34 0 0 Z " fill="#000FFF" transform="translate(22,12)"/>
+<path d="M0 0 C3 1 3 1 3 1 Z " fill="#0031FF" transform="translate(81,127)"/>
+<path d="M0 0 C3 1 3 1 3 1 Z " fill="#0031FF" transform="translate(44,127)"/>
+<path d="M0 0 C3 1 3 1 3 1 Z " fill="#0038FF" transform="translate(84,126)"/>
+<path d="M0 0 C3 1 3 1 3 1 Z " fill="#0038FF" transform="translate(41,126)"/>
+<path d="" fill="#0038FF" transform="translate(0,0)"/>
+<path d="" fill="#0038FF" transform="translate(0,0)"/>
+<path d="" fill="#0038FF" transform="translate(0,0)"/>
+<path d="M0 0 C3 1 3 1 3 1 Z " fill="#0038FF" transform="translate(84,1)"/>
+<path d="M0 0 C3 1 3 1 3 1 Z " fill="#0038FF" transform="translate(41,1)"/>
+<path d="M0 0 C3 1 3 1 3 1 Z " fill="#0031FF" transform="translate(81,0)"/>
+<path d="M0 0 C3 1 3 1 3 1 Z " fill="#0031FF" transform="translate(44,0)"/>
+<path d="M0 0 C2 1 2 1 2 1 Z " fill="#002AFF" transform="translate(87,125)"/>
+<path d="M0 0 C2 1 2 1 2 1 Z " fill="#002AFF" transform="translate(39,125)"/>
+<path d="M0 0 C2 1 2 1 2 1 Z " fill="#002AFF" transform="translate(89,124)"/>
+<path d="M0 0 C2 1 2 1 2 1 Z " fill="#002AFF" transform="translate(37,124)"/>
+<path d="M0 0 C2 1 2 1 2 1 Z " fill="#002AFF" transform="translate(91,123)"/>
+<path d="M0 0 C2 1 2 1 2 1 Z " fill="#002AFF" transform="translate(93,122)"/>
+<path d="M0 0 C2 1 2 1 2 1 Z " fill="#002AFF" transform="translate(33,122)"/>
+<path d="M0 0 C2 1 2 1 2 1 Z " fill="#0000FF" transform="translate(95,121)"/>
+<path d="M0 0 C2 1 2 1 2 1 Z " fill="#0000FF" transform="translate(31,121)"/>
+<path d="M0 0 C2 1 2 1 2 1 Z " fill="#002AFF" transform="translate(97,120)"/>
+<path d="M0 0 C2 1 2 1 2 1 Z " fill="#002AFF" transform="translate(29,120)"/>
+<path d="M0 0 C2 1 2 1 2 1 Z " fill="#002AFF" transform="translate(100,118)"/>
+<path d="M0 0 C2 1 2 1 2 1 Z " fill="#002AFF" transform="translate(26,118)"/>
+<path d="" fill="#002AFF" transform="translate(0,0)"/>
+<path d="" fill="#002AFF" transform="translate(0,0)"/>
+<path d="" fill="#001FFF" transform="translate(0,0)"/>
+<path d="" fill="#001FFF" transform="translate(0,0)"/>
+<path d="" fill="#001FFF" transform="translate(0,0)"/>
+<path d="" fill="#002AFF" transform="translate(0,0)"/>
+<path d="" fill="#001FFF" transform="translate(0,0)"/>
+<path d="" fill="#002AFF" transform="translate(0,0)"/>
+<path d="M0 0 C2 1 2 1 2 1 Z " fill="#0000FF" transform="translate(105,13)"/>
+<path d="M0 0 C2 1 2 1 2 1 Z " fill="#002AFF" transform="translate(100,9)"/>
+<path d="M0 0 C2 1 2 1 2 1 Z " fill="#002AFF" transform="translate(26,9)"/>
+<path d="M0 0 C2 1 2 1 2 1 Z " fill="#002AFF" transform="translate(97,7)"/>
+<path d="M0 0 C2 1 2 1 2 1 Z " fill="#002AFF" transform="translate(29,7)"/>
+<path d="M0 0 C2 1 2 1 2 1 Z " fill="#0000FF" transform="translate(95,6)"/>
+<path d="M0 0 C2 1 2 1 2 1 Z " fill="#0000FF" transform="translate(31,6)"/>
+<path d="M0 0 C2 1 2 1 2 1 Z " fill="#002AFF" transform="translate(93,5)"/>
+<path d="M0 0 C2 1 2 1 2 1 Z " fill="#002AFF" transform="translate(33,5)"/>
+<path d="M0 0 C2 1 2 1 2 1 Z " fill="#002AFF" transform="translate(91,4)"/>
+<path d="M0 0 C2 1 2 1 2 1 Z " fill="#002AFF" transform="translate(35,4)"/>
+<path d="M0 0 C2 1 2 1 2 1 Z " fill="#002AFF" transform="translate(89,3)"/>
+<path d="M0 0 C2 1 2 1 2 1 Z " fill="#002AFF" transform="translate(37,3)"/>
+<path d="M0 0 C2 1 2 1 2 1 Z " fill="#002AFF" transform="translate(87,2)"/>
+<path d="M0 0 C2 1 2 1 2 1 Z " fill="#002AFF" transform="translate(39,2)"/>
+<path d="" fill="#0055FF" transform="translate(0,0)"/>
+<path d="" fill="#0055FF" transform="translate(0,0)"/>
+<path d="" fill="#0055FF" transform="translate(0,0)"/>
+<path d="" fill="#0000FF" transform="translate(0,0)"/>
+<path d="" fill="#0000FF" transform="translate(0,0)"/>
+<path d="" fill="#0055FF" transform="translate(0,0)"/>
+<path d="" fill="#003FFF" transform="translate(0,0)"/>
+<path d="" fill="#0000FF" transform="translate(0,0)"/>
+<path d="" fill="#0000FF" transform="translate(0,0)"/>
+<path d="" fill="#0000FF" transform="translate(0,0)"/>
+<path d="" fill="#0000FF" transform="translate(0,0)"/>
+<path d="" fill="#0055FF" transform="translate(0,0)"/>
+<path d="" fill="#0055FF" transform="translate(0,0)"/>
+<path d="" fill="#0055FF" transform="translate(0,0)"/>
+<path d="" fill="#0055FF" transform="translate(0,0)"/>
+<path d="" fill="#0000FF" transform="translate(0,0)"/>
+<path d="" fill="#0055FF" transform="translate(0,0)"/>
+<path d="" fill="#0000FF" transform="translate(0,0)"/>
+<path d="" fill="#0055FF" transform="translate(0,0)"/>
+<path d="" fill="#0055FF" transform="translate(0,0)"/>
+<path d="" fill="#003FFF" transform="translate(0,0)"/>
+<path d="" fill="#0055FF" transform="translate(0,0)"/>
+<path d="" fill="#003FFF" transform="translate(0,0)"/>
+<path d="" fill="#0000FF" transform="translate(0,0)"/>
+<path d="" fill="#0055FF" transform="translate(0,0)"/>
+<path d="" fill="#0000FF" transform="translate(0,0)"/>
+<path d="" fill="#0055FF" transform="translate(0,0)"/>
+<path d="" fill="#0055FF" transform="translate(0,0)"/>
+<path d="" fill="#0055FF" transform="translate(0,0)"/>
+<path d="" fill="#0055FF" transform="translate(0,0)"/>
+<path d="" fill="#0055FF" transform="translate(0,0)"/>
+<path d="" fill="#0000FF" transform="translate(0,0)"/>
+<path d="" fill="#0000FF" transform="translate(0,0)"/>
+<path d="" fill="#0000FF" transform="translate(0,0)"/>
+<path d="" fill="#0000FF" transform="translate(0,0)"/>
+<path d="" fill="#003FFF" transform="translate(0,0)"/>
+<path d="" fill="#0055FF" transform="translate(0,0)"/>
+<path d="" fill="#003FFF" transform="translate(0,0)"/>
+<path d="" fill="#0000FF" transform="translate(0,0)"/>
+<path d="" fill="#0000FF" transform="translate(0,0)"/>
+<path d="" fill="#0055FF" transform="translate(0,0)"/>
+<path d="" fill="#0055FF" transform="translate(0,0)"/>
+</svg>

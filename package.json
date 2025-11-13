@@ -1,0 +1,36 @@
+{
+  "name": "@fifteenfigures/abyss-config",
+  "version": "0.0.24",
+  "description": "A collection of all Abyss contract ABIs, collated tokens and deployment addresses.",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "assets"
+  ],
+  "scripts": {
+    "build": "rm -rf dist && tsup",
+    "release": "npm publish --access=public",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git"
+  },
+  "keywords": [
+    "config"
+  ],
+  "author": "fifteenfigures",
+  "license": "MIT",
+  "bugs": {},
+  "homepage": "",
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "viem": "^2.37.9",
+    "wagmi": "^2.17.5"
+  }
+}
