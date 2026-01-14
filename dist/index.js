@@ -39,7 +39,7 @@ __export(index_exports, {
 module.exports = __toCommonJS(index_exports);
 
 // deployments/testnet/arbitrumsepolia/main.json
-var abi = [{ inputs: [{ internalType: "bytes32", name: "initLeaf", type: "bytes32" }, { internalType: "address", name: "_verifier", type: "address" }, { internalType: "address", name: "silentToken", type: "address" }], stateMutability: "nonpayable", type: "constructor" }, { inputs: [{ internalType: "uint256", name: "ethSent", type: "uint256" }, { internalType: "uint256", name: "deposit", type: "uint256" }], name: "ETHSentLessThanDeposit", type: "error" }, { inputs: [{ internalType: "bytes32", name: "leaf", type: "bytes32" }], name: "KeyAlreadyUsed", type: "error" }, { inputs: [{ internalType: "uint256", name: "nullifier", type: "uint256" }], name: "NullifierUsed", type: "error" }, { inputs: [], name: "ProofNotVerified", type: "error" }, { inputs: [], name: "ReentrancyGuardReentrantCall", type: "error" }, { inputs: [{ internalType: "bytes32", name: "root", type: "bytes32" }], name: "RootNotInHistory", type: "error" }, { inputs: [{ internalType: "uint256", name: "withdrawal", type: "uint256" }], name: "WithdrawalExceedsMax", type: "error" }, { anonymous: false, inputs: [{ indexed: true, internalType: "bytes32", name: "leaf", type: "bytes32" }], name: "DepositAdded", type: "event" }, { inputs: [{ internalType: "bytes[]", name: "depositKeys", type: "bytes[]" }], name: "deposit", outputs: [], stateMutability: "nonpayable", type: "function" }, { inputs: [{ internalType: "uint256", name: "amount", type: "uint256" }], name: "depositCountForAmount", outputs: [{ internalType: "uint256", name: "depositCount", type: "uint256" }], stateMutability: "view", type: "function" }, { inputs: [], name: "getLast64Roots", outputs: [{ internalType: "bytes32[64]", name: "", type: "bytes32[64]" }], stateMutability: "view", type: "function" }, { inputs: [{ internalType: "bytes32", name: "leaf", type: "bytes32" }], name: "leaves", outputs: [{ internalType: "bool", name: "inUse", type: "bool" }], stateMutability: "view", type: "function" }, { inputs: [], name: "length", outputs: [{ internalType: "uint40", name: "", type: "uint40" }], stateMutability: "view", type: "function" }, { inputs: [], name: "root", outputs: [{ internalType: "bytes32", name: "", type: "bytes32" }], stateMutability: "view", type: "function" }, { inputs: [{ internalType: "bytes32", name: "root", type: "bytes32" }, { internalType: "bytes", name: "withdrawalKey", type: "bytes" }, { internalType: "uint256[2]", name: "pA", type: "uint256[2]" }, { internalType: "uint256[2][2]", name: "pB", type: "uint256[2][2]" }, { internalType: "uint256[2]", name: "pC", type: "uint256[2]" }, { internalType: "uint256", name: "nullifier", type: "uint256" }, { internalType: "address", name: "recipient", type: "address" }, { internalType: "uint256", name: "amount", type: "uint256" }], name: "withdraw", outputs: [], stateMutability: "nonpayable", type: "function" }, { inputs: [{ internalType: "uint256", name: "amount", type: "uint256" }], name: "withdrawalCountForAmount", outputs: [{ internalType: "uint256", name: "depositCount", type: "uint256" }], stateMutability: "view", type: "function" }, { inputs: [{ internalType: "bytes", name: "withdrawalKey", type: "bytes" }], name: "withdrawals", outputs: [{ internalType: "uint256", name: "amountWithdrawn", type: "uint256" }], stateMutability: "view", type: "function" }, { stateMutability: "payable", type: "receive" }];
+var abi = [{ inputs: [{ internalType: "uint8", name: "depth", type: "uint8" }, { internalType: "bytes32", name: "initLeaf", type: "bytes32" }, { internalType: "address", name: "_verifier", type: "address" }, { internalType: "address", name: "silentToken", type: "address" }], stateMutability: "nonpayable", type: "constructor" }, { inputs: [{ internalType: "uint256", name: "ethSent", type: "uint256" }, { internalType: "uint256", name: "deposit", type: "uint256" }], name: "ETHSentLessThanDeposit", type: "error" }, { inputs: [{ internalType: "bytes32", name: "leaf", type: "bytes32" }], name: "KeyAlreadyUsed", type: "error" }, { inputs: [{ internalType: "uint256", name: "nullifier", type: "uint256" }], name: "NullifierUsed", type: "error" }, { inputs: [], name: "ProofNotVerified", type: "error" }, { inputs: [], name: "ReentrancyGuardReentrantCall", type: "error" }, { inputs: [{ internalType: "bytes32", name: "root", type: "bytes32" }], name: "RootNotInHistory", type: "error" }, { inputs: [{ internalType: "uint256", name: "withdrawal", type: "uint256" }], name: "WithdrawalExceedsMax", type: "error" }, { anonymous: false, inputs: [{ indexed: true, internalType: "bytes32", name: "leaf", type: "bytes32" }], name: "DepositAdded", type: "event" }, { inputs: [{ internalType: "bytes[]", name: "depositKeys", type: "bytes[]" }], name: "deposit", outputs: [], stateMutability: "nonpayable", type: "function" }, { inputs: [{ internalType: "uint256", name: "amount", type: "uint256" }], name: "depositCountForAmount", outputs: [{ internalType: "uint256", name: "depositCount", type: "uint256" }], stateMutability: "view", type: "function" }, { inputs: [], name: "getLast64Roots", outputs: [{ internalType: "bytes32[64]", name: "", type: "bytes32[64]" }], stateMutability: "view", type: "function" }, { inputs: [{ internalType: "bytes32", name: "leaf", type: "bytes32" }], name: "leaves", outputs: [{ internalType: "bool", name: "inUse", type: "bool" }], stateMutability: "view", type: "function" }, { inputs: [], name: "length", outputs: [{ internalType: "uint40", name: "", type: "uint40" }], stateMutability: "view", type: "function" }, { inputs: [], name: "root", outputs: [{ internalType: "bytes32", name: "", type: "bytes32" }], stateMutability: "view", type: "function" }, { inputs: [{ internalType: "bytes32", name: "root", type: "bytes32" }, { internalType: "bytes", name: "withdrawalKey", type: "bytes" }, { internalType: "uint256[2]", name: "pA", type: "uint256[2]" }, { internalType: "uint256[2][2]", name: "pB", type: "uint256[2][2]" }, { internalType: "uint256[2]", name: "pC", type: "uint256[2]" }, { internalType: "uint256", name: "nullifier", type: "uint256" }, { internalType: "address", name: "recipient", type: "address" }, { internalType: "uint256", name: "amount", type: "uint256" }], name: "withdraw", outputs: [], stateMutability: "nonpayable", type: "function" }, { inputs: [{ internalType: "uint256", name: "amount", type: "uint256" }], name: "withdrawalCountForAmount", outputs: [{ internalType: "uint256", name: "depositCount", type: "uint256" }], stateMutability: "view", type: "function" }, { inputs: [{ internalType: "bytes", name: "withdrawalKey", type: "bytes" }], name: "withdrawals", outputs: [{ internalType: "uint256", name: "amountWithdrawn", type: "uint256" }], stateMutability: "view", type: "function" }];
 
 // deployments/testnet/arbitrumsepolia/oracle-registry.json
 var abi2 = [{ inputs: [{ internalType: "address", name: "multiSigAddress", type: "address" }, { components: [{ internalType: "address", name: "asset", type: "address" }, { internalType: "bytes32", name: "priceFeedId", type: "bytes32" }], internalType: "struct IOracleRegistry.OracleParams[]", name: "oracleParams", type: "tuple[]" }], stateMutability: "nonpayable", type: "constructor" }, { inputs: [], name: "NotOwner", type: "error" }, { inputs: [{ components: [{ internalType: "address", name: "asset", type: "address" }, { internalType: "bytes32", name: "priceFeedId", type: "bytes32" }], internalType: "struct IOracleRegistry.OracleParams[]", name: "oracleParams", type: "tuple[]" }], name: "addAssetPriceFeeds", outputs: [], stateMutability: "nonpayable", type: "function" }, { inputs: [{ internalType: "address", name: "asset", type: "address" }], name: "getPriceFeed", outputs: [{ internalType: "bytes32", name: "", type: "bytes32" }], stateMutability: "view", type: "function" }, { inputs: [], name: "owner", outputs: [{ internalType: "address", name: "", type: "address" }], stateMutability: "view", type: "function" }, { inputs: [{ internalType: "address[]", name: "assets", type: "address[]" }], name: "removeAssetPriceFeeds", outputs: [], stateMutability: "nonpayable", type: "function" }];
@@ -67,54 +67,54 @@ var import_chains4 = require("wagmi/chains");
 // json/deployments.json
 var deployments_default = {
   "43113": {
-    stableTokenAddress: "0xd39CE8E9B568E09F5b3Ab26D09271aA8B1D50569",
-    oracleRegistryAddress: "0xf9A6A09C9DB2e323e024C88404f19AC10FC2D2A0",
-    swapperAddress: "0x7FC21811DB78dE5CFFC1d4ac721d46DBDd008182",
-    groth16VerifierAddress: "0x1E4332276018E1990CC496F659A2FEeF6fC21A9d",
-    poseidonT2Address: "0x57e61cBf749bC206B00cD4c291Cad627d42b2fC4",
-    poseidonT3Address: "0x79885927c3d1784182Af3cFB5365214Ee5719deF",
-    mainAddress: "0xa4f76Bac5e993A477Cdb7337cF446978696B3975",
-    blockNumber: 47668796
+    stableTokenAddress: "0x7e429179ae9dA257f3DEed4a79dFA961040d5feF",
+    oracleRegistryAddress: "0xD8dFE03Cd5E7372D00602687A6E5Ee4aE796E14A",
+    swapperAddress: "0x722321Db2b387d0122a32008B79A1bD0Bd169BCc",
+    groth16VerifierAddress: "0xC435Ff7F9a4afE6cEf16855851560930706C881C",
+    poseidonT2Address: "0xf319F38925ff798cA6Bbd4a5eAbc11807Aad82c6",
+    poseidonT3Address: "0x991A06986461e74e834458f4596269f70590e7CE",
+    mainAddress: "0x36e9696DA14F7CF545b5FBd47181C95AD28bFaE7",
+    blockNumber: 50500054
   },
   "84532": {
-    stableTokenAddress: "0xdaB0819E03b1C6232894732F1469f07dfc78738c",
-    oracleRegistryAddress: "0x722321Db2b387d0122a32008B79A1bD0Bd169BCc",
-    swapperAddress: "0xC435Ff7F9a4afE6cEf16855851560930706C881C",
-    groth16VerifierAddress: "0xf319F38925ff798cA6Bbd4a5eAbc11807Aad82c6",
-    poseidonT2Address: "0x991A06986461e74e834458f4596269f70590e7CE",
-    poseidonT3Address: "0x36e9696DA14F7CF545b5FBd47181C95AD28bFaE7",
-    mainAddress: "0x9A480c68bd63C12B1061FF998a8311E43Dc75a58",
-    blockNumber: 33636734
+    stableTokenAddress: "0xa03AD16e3460116944C9e8dCB644fe317c2Ae90a",
+    oracleRegistryAddress: "0xC7FA83B96cAC86F000CE677A3D43127d361DA4D5",
+    swapperAddress: "0x9FBcf25A9057D6Ffe50a3D9971bFDB4d05A856C7",
+    groth16VerifierAddress: "0xe0DF2775E70040Fe7469A82BC22A614ed06054D7",
+    poseidonT2Address: "0x5D86a55f720d7173ab3639558F511AB618cEBFB7",
+    poseidonT3Address: "0xe8686444e6ccf05FAd7f4e858A9f902EbCf9a35B",
+    mainAddress: "0x06463dFE043a840Fd026acD3E0C480B82c799986",
+    blockNumber: 36308788
   },
   "421614": {
-    stableTokenAddress: "0x88a225bB8992Dc93F8ABce4eeefc3A69cE791ef3",
-    oracleRegistryAddress: "0x12EBbdb53888b2BE5af69176a0AD342324BC6B0f",
-    swapperAddress: "0xD234698072a8709b48d36C5916D88fF66Aa46607",
-    groth16VerifierAddress: "0x9601fa11710a24d4045914062c10b838292A2f84",
-    poseidonT2Address: "0x58C492E51Cb2Ec9e7E0A78Cf9209B4E86EFB72a8",
-    poseidonT3Address: "0xB5d899ffB04A6EE8A959Ca0384E471d794302f1A",
-    mainAddress: "0x9A694029524cF067802A312350042F129ff41559",
-    blockNumber: 214814577
+    stableTokenAddress: "0x0d296E8EE71F3af8C86ed12CFae3990cA3e26b05",
+    oracleRegistryAddress: "0x392bA5DFBE82d4291Ed83D132e3A1B11a0386F38",
+    swapperAddress: "0x41C5Df2a95465d32aA8a88526A273FDcB0D19f0b",
+    groth16VerifierAddress: "0x846b92aC91da59778De0453E87a584835EBF9D7D",
+    poseidonT2Address: "0x9eAAa9e05db88e23cACE33e830aCef8f4556CFD0",
+    poseidonT3Address: "0x8AbE248eBDc2AC98FF24F8f347edef450Fa43F91",
+    mainAddress: "0x713A1F8a2c23DfC994cB59e48B38643E485Fa4Ee",
+    blockNumber: 233381229
   },
   "11155111": {
-    stableTokenAddress: "0x80973054eFa0213E8e741899895109656EcB16F9",
-    oracleRegistryAddress: "0x56Cfc47d0ECAA83EC36A896ddcEE4d9d45527dDD",
-    swapperAddress: "0xaE1e34F76125e9437b04479E2E5ee98D18246676",
-    groth16VerifierAddress: "0xb1cd084f6bA0B4f93CBb7AF5E94a9A8d6Eb2Fa43",
-    poseidonT2Address: "0xAa2e7562b88a30E71FFA16c640cD8FD6513a5cB8",
-    poseidonT3Address: "0x47a944Eac07A2900120d6B84f5BcDFfbc82401C9",
-    mainAddress: "0xbcA582f465253541E86979BD90Bd40738B424384",
-    blockNumber: 9621783
+    stableTokenAddress: "0xF7214121f0cD2fBFD4F9B72b0F84Adb0dAd4dFB0",
+    oracleRegistryAddress: "0x815181310e8E18c65c24BF66951C7881eC83A08c",
+    swapperAddress: "0xEc2daA2b4f9c4862a541ACc54aeDb4D01991d185",
+    groth16VerifierAddress: "0xdcdFeaD3A95e30D3A9b26fC9F2f97Fee29d5E57d",
+    poseidonT2Address: "0xbE1f7fF512Acf056b2C719d196475561C26538CE",
+    poseidonT3Address: "0xb629424691cE225F0600CE25a4099feDE34E13A5",
+    mainAddress: "0x536abd48f0FaFE41591cE60056F5856758042d4D",
+    blockNumber: 10041649
   },
   "11155420": {
-    stableTokenAddress: "0x7763EFb4f64671cD952427C34487C13940D388c1",
-    oracleRegistryAddress: "0x1336f4630095e23cb90355ed9Ad43bBd45aBEBf0",
-    swapperAddress: "0x7Dd083AbB19367A488b6Ac40A13775460D75a924",
-    groth16VerifierAddress: "0x6549bb74Ed74F7B42cB60F3da582Dbe6A5cB207b",
-    poseidonT2Address: "0x9ACcecBB9384c1EF35289a9eFaDaFAedC3F6cB76",
-    poseidonT3Address: "0xaFf5843d498e7A6e2BC28A56DF0D589602a4BD1f",
-    mainAddress: "0x00F82520D2990E321e53B6750BdA59aC752E02e1",
-    blockNumber: 35619711
+    stableTokenAddress: "0x05f9753c680740174347B1AF457C87E4aA02bd94",
+    oracleRegistryAddress: "0x44F7f897e2a0Bfa7f8D7Aa38999c844fF7E204e4",
+    swapperAddress: "0x0062f8cAf71829a80333cA497e719d5Db627BFB3",
+    groth16VerifierAddress: "0x786763054D13923849cCFe304c62C0AF51cB52D7",
+    poseidonT2Address: "0x473636955c9d4166aDC5c7b6EbE64dD2056160DB",
+    poseidonT3Address: "0x31B75A338B738B629277c34cE596C550D34af1F3",
+    mainAddress: "0x8C208008000f34884FD3f754353c24F6CFD3631e",
+    blockNumber: 38294167
   }
 };
 
@@ -172,12 +172,12 @@ var USDC = {
   symbol: "USDC",
   image: USDC_IMG
 };
-var usdc_default2 = { [USDC.address]: USDC };
+var usdc_default2 = USDC;
 
 // src/testnets/arbitrum-sepolia/tokens/eth.ts
 var import_chains3 = require("viem/chains");
 
-// ../../node_modules/ethers/lib.esm/constants/addresses.js
+// ../../../node_modules/ethers/lib.esm/constants/addresses.js
 var ZeroAddress = "0x0000000000000000000000000000000000000000";
 
 // src/testnets/arbitrum-sepolia/tokens/eth.ts
@@ -188,10 +188,10 @@ var ETH = {
   symbol: "ETH",
   image: ETH_IMG
 };
-var eth_default2 = { [ETH.address]: ETH };
+var eth_default2 = ETH;
 
 // src/testnets/arbitrum-sepolia/index.ts
-var tokens = __spreadValues(__spreadValues({}, eth_default2), usdc_default2);
+var tokens = [eth_default2, usdc_default2];
 var arbitrumSepoliaChainConfig = {
   [import_chains4.arbitrumSepolia.id]: {
     abyssAddress: deployments_default[import_chains4.arbitrumSepolia.id].mainAddress,
@@ -199,7 +199,8 @@ var arbitrumSepoliaChainConfig = {
     swapperAddress: deployments_default[import_chains4.arbitrumSepolia.id].swapperAddress,
     blockNumber: deployments_default[import_chains4.arbitrumSepolia.id].blockNumber,
     image: ARBITRUM_IMG,
-    tokens: __spreadValues({}, tokens)
+    tokens,
+    indexerURL: "https://api.studio.thegraph.com/query/1723004/arbitrum-sepolia/version/latest"
   }
 };
 
@@ -215,7 +216,7 @@ var USDC2 = {
   symbol: "USDC",
   image: USDC_IMG
 };
-var usdc_default3 = { [USDC2.address]: USDC2 };
+var usdc_default3 = USDC2;
 
 // src/testnets/avalanche-fuji/tokens/avax.ts
 var import_chains6 = require("viem/chains");
@@ -226,10 +227,10 @@ var AVAX = {
   symbol: "AVAX",
   image: AVAX_IMG
 };
-var avax_default2 = { [AVAX.address]: AVAX };
+var avax_default2 = AVAX;
 
 // src/testnets/avalanche-fuji/index.ts
-var tokens2 = __spreadValues(__spreadValues({}, avax_default2), usdc_default3);
+var tokens2 = [avax_default2, usdc_default3];
 var avalancheFujiChainConfig = {
   [import_chains7.avalancheFuji.id]: {
     abyssAddress: deployments_default[import_chains7.avalancheFuji.id].mainAddress,
@@ -237,7 +238,8 @@ var avalancheFujiChainConfig = {
     swapperAddress: deployments_default[import_chains7.avalancheFuji.id].swapperAddress,
     blockNumber: deployments_default[import_chains7.avalancheFuji.id].blockNumber,
     image: AVALANCHE_IMG,
-    tokens: __spreadValues({}, tokens2)
+    tokens: tokens2,
+    indexerURL: ""
   }
 };
 
@@ -253,7 +255,7 @@ var USDC3 = {
   symbol: "USDC",
   image: USDC_IMG
 };
-var usdc_default4 = { [USDC3.address]: USDC3 };
+var usdc_default4 = USDC3;
 
 // src/testnets/base-sepolia/tokens/eth.ts
 var import_chains9 = require("viem/chains");
@@ -264,10 +266,10 @@ var ETH2 = {
   symbol: "ETH",
   image: ETH_IMG
 };
-var eth_default3 = { [ETH2.address]: ETH2 };
+var eth_default3 = ETH2;
 
 // src/testnets/base-sepolia/index.ts
-var tokens3 = __spreadValues(__spreadValues({}, eth_default3), usdc_default4);
+var tokens3 = [eth_default3, usdc_default4];
 var baseSepoliaChainConfig = {
   [import_chains10.baseSepolia.id]: {
     abyssAddress: deployments_default[import_chains10.baseSepolia.id].mainAddress,
@@ -275,7 +277,8 @@ var baseSepoliaChainConfig = {
     swapperAddress: deployments_default[import_chains10.baseSepolia.id].swapperAddress,
     blockNumber: deployments_default[import_chains10.baseSepolia.id].blockNumber,
     image: BASE_IMG,
-    tokens: __spreadValues({}, tokens3)
+    tokens: tokens3,
+    indexerURL: "https://api.studio.thegraph.com/query/1723004/base-sepolia/version/latest"
   }
 };
 
@@ -291,7 +294,7 @@ var USDC4 = {
   symbol: "USDC",
   image: USDC_IMG
 };
-var usdc_default5 = { [USDC4.address]: USDC4 };
+var usdc_default5 = USDC4;
 
 // src/testnets/optimism-sepolia/tokens/eth.ts
 var import_chains12 = require("viem/chains");
@@ -302,10 +305,10 @@ var ETH3 = {
   symbol: "ETH",
   image: ETH_IMG
 };
-var eth_default4 = { [ETH3.address]: ETH3 };
+var eth_default4 = ETH3;
 
 // src/testnets/optimism-sepolia/index.ts
-var tokens4 = __spreadValues(__spreadValues({}, eth_default4), usdc_default5);
+var tokens4 = [eth_default4, usdc_default5];
 var optimismSepoliaChainConfig = {
   [import_chains13.optimismSepolia.id]: {
     abyssAddress: deployments_default[import_chains13.optimismSepolia.id].mainAddress,
@@ -313,7 +316,8 @@ var optimismSepoliaChainConfig = {
     swapperAddress: deployments_default[import_chains13.optimismSepolia.id].swapperAddress,
     blockNumber: deployments_default[import_chains13.optimismSepolia.id].blockNumber,
     image: OP_IMG,
-    tokens: __spreadValues({}, tokens4)
+    tokens: tokens4,
+    indexerURL: "https://api.studio.thegraph.com/query/1723004/optimism-sepolia/version/latest"
   }
 };
 
@@ -329,7 +333,7 @@ var USDC5 = {
   symbol: "USDC",
   image: USDC_IMG
 };
-var usdc_default6 = { [USDC5.address]: USDC5 };
+var usdc_default6 = USDC5;
 
 // src/testnets/sepolia/tokens/eth.ts
 var import_chains15 = require("viem/chains");
@@ -340,10 +344,10 @@ var ETH4 = {
   symbol: "ETH",
   image: ETH_IMG
 };
-var eth_default5 = { [ETH4.address]: ETH4 };
+var eth_default5 = ETH4;
 
 // src/testnets/sepolia/index.ts
-var tokens5 = __spreadValues(__spreadValues({}, eth_default5), usdc_default6);
+var tokens5 = [eth_default5, usdc_default6];
 var sepoliaChainConfig = {
   [import_chains16.sepolia.id]: {
     abyssAddress: deployments_default[import_chains16.sepolia.id].mainAddress,
@@ -351,7 +355,8 @@ var sepoliaChainConfig = {
     swapperAddress: deployments_default[import_chains16.sepolia.id].swapperAddress,
     blockNumber: deployments_default[import_chains16.sepolia.id].blockNumber,
     image: ETH_IMG,
-    tokens: __spreadValues({}, tokens5)
+    tokens: tokens5,
+    indexerURL: ""
   }
 };
 

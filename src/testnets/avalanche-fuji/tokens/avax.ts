@@ -11,4 +11,4 @@ const AVAX: Token = {
     image: AVAX_IMG
 }
 
-export default { [AVAX.address]: AVAX }
+export default AVAX

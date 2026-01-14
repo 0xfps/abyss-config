@@ -11,4 +11,4 @@ const ETH: Token = {
     image: ETH_IMG
 }
 
-export default { [ETH.address]: ETH }
+export default ETH
