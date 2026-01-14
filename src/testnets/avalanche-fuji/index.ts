@@ -1,14 +1,12 @@
 import { avalancheFuji } from "wagmi/chains"
-import { ChainConfig, Tokens } from "../../../types/types";
+import { ChainConfig } from "../../../types/types";
 import deployments from "../../../json/deployments.json"
 import usdc from "./tokens/usdc";
 import avax from "./tokens/avax";
 import { AVALANCHE_IMG } from "../../utils/asset-imgs";
+import { Token } from "../../../types/token";
 
-const tokens: Tokens = {
-    ...avax,
-    ...usdc
-}
+const tokens: Token[] =[avax, usdc]
 
 export const avalancheFujiChainConfig: ChainConfig = {
     [avalancheFuji.id]: {
@@ -17,8 +15,7 @@ export const avalancheFujiChainConfig: ChainConfig = {
         swapperAddress: deployments[avalancheFuji.id].swapperAddress,
         blockNumber: deployments[avalancheFuji.id].blockNumber,
         image: AVALANCHE_IMG,
-        tokens: {
-            ...tokens
-        }
+        tokens,
+        indexerURL: ""
     }
 }

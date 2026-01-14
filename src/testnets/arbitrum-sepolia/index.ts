@@ -1,14 +1,12 @@
 import { arbitrumSepolia } from "wagmi/chains"
-import { ChainConfig, Tokens } from "../../../types/types";
+import { ChainConfig } from "../../../types/types";
 import deployments from "../../../json/deployments.json"
 import usdc from "./tokens/usdc";
 import eth from "./tokens/eth";
-import { ARBITRUM_IMG, AVAX_IMG } from "../../utils/asset-imgs";
+import { ARBITRUM_IMG } from "../../utils/asset-imgs";
+import { Token } from "../../../types/token";
 
-const tokens: Tokens = {
-    ...eth,
-    ...usdc
-}
+const tokens: Token[] = [eth, usdc]
 
 export const arbitrumSepoliaChainConfig: ChainConfig = {
     [arbitrumSepolia.id]: {
@@ -17,8 +15,7 @@ export const arbitrumSepoliaChainConfig: ChainConfig = {
         swapperAddress: deployments[arbitrumSepolia.id].swapperAddress,
         blockNumber: deployments[arbitrumSepolia.id].blockNumber,
         image: ARBITRUM_IMG,
-        tokens: {
-            ...tokens
-        }
+        tokens,
+        indexerURL: "https://api.studio.thegraph.com/query/1723004/arbitrum-sepolia/version/latest"
     }
 }

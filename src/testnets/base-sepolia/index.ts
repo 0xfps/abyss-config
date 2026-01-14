@@ -1,14 +1,12 @@
 import { baseSepolia } from "wagmi/chains"
-import { ChainConfig, Tokens } from "../../../types/types";
+import { ChainConfig } from "../../../types/types";
 import deployments from "../../../json/deployments.json"
 import usdc from "./tokens/usdc";
 import eth from "./tokens/eth";
 import { BASE_IMG } from "../../utils/asset-imgs";
+import { Token } from "../../../types/token";
 
-const tokens: Tokens = {
-    ...eth,
-    ...usdc
-}
+const tokens: Token[] = [eth, usdc]
 
 export const baseSepoliaChainConfig: ChainConfig = {
     [baseSepolia.id]: {
@@ -17,8 +15,7 @@ export const baseSepoliaChainConfig: ChainConfig = {
         swapperAddress: deployments[baseSepolia.id].swapperAddress,
         blockNumber: deployments[baseSepolia.id].blockNumber,
         image: BASE_IMG,
-        tokens: {
-            ...tokens
-        }
+        tokens,
+        indexerURL: "https://api.studio.thegraph.com/query/1723004/base-sepolia/version/latest"
     }
 }

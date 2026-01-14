@@ -14,9 +14,9 @@ type Addresses = {
     swapperAddress: string;
     blockNumber: number;
     image: string;
-    tokens: Tokens;
+    tokens: Token[];
+    indexerURL: string;
 };
-type Tokens = Record<string, Token>;
 type ChainConfig = Record<number, Addresses>;
 
 type NetworkConfig = {
@@ -74,13 +74,6 @@ declare const abyssConfig: {
         stateMutability: string;
         type: string;
         anonymous?: undefined;
-    } | {
-        stateMutability: string;
-        type: string;
-        inputs?: undefined;
-        name?: undefined;
-        anonymous?: undefined;
-        outputs?: undefined;
     })[];
     oracleRegistryAbi: ({
         inputs: ({

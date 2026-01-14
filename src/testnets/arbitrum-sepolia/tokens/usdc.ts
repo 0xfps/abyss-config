@@ -11,4 +11,4 @@ const USDC: Token = {
     image: USDC_IMG
 }
 
-export default { [USDC.address]: USDC }
+export default USDC
